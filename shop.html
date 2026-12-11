@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>finderfound // shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Finderfound merch: Bitcoin tees, a hoodie and a mug." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    .ff-shop { padding: 60px 7vw 80px; position: relative; z-index: 2; }
+    .ff-shop h1 { font-size: clamp(1.85rem, 3.8vw, 2.6rem); margin: 0 0 8px; text-align: center; }
+    .ff-shop > p { text-align: center; color: var(--muted); max-width: 460px; margin: 0 auto 42px; font-size: 1rem; }
+    .ff-shop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; max-width: 1080px; margin: 0 auto; }
+    .ff-shop-item { display: flex; flex-direction: column; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-soft); background: #0a0c1f; color: var(--fg); text-decoration: none; transition: transform 0.25s cubic-bezier(0.23,1,0.32,1), border-color 0.2s ease, box-shadow 0.25s ease; }
+    .ff-shop-item:hover, .ff-shop-item:focus-visible { transform: translateY(-4px); border-color: rgba(77,242,194,0.35); box-shadow: 0 8px 30px rgba(77,242,194,0.12); }
+    .ff-shop-item img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #fff; }
+    .ff-shop-info { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; }
+    .ff-shop-title { font-weight: 600; font-size: 1rem; line-height: 1.25; }
+    .ff-shop-sub { color: var(--muted); font-size: 0.82rem; }
+    .ff-shop-price { margin-top: 6px; font-weight: 700; color: var(--accent); }
+    .ff-shop-cta { text-align: center; margin-top: 38px; }
+    .ff-shop-note { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 18px; }
+  </style>
+</head>
+<body class="ff-body">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">✦</span>
+      <span class="logo-text">finderfound</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">home</a>
+      <a href="art.html">art</a>
+      <a href="shop.html">shop</a>
+    </nav>
+  </header>
+
+  <!-- SHOP -->
+  <section class="ff-shop">
+    <h1>The <span class="ff-accent">Shop</span></h1>
+    <p>Bitcoin-culture tees, a hoodie and a mug. Printed on demand and shipped by Printify.</p>
+
+    <div class="ff-shop-grid">
+      <a href="https://finderfound.printify.me/product/35931775" class="ff-shop-item" target="_blank" rel="noopener">
+        <img src="assets/shop/dont-trust-verify-tee.jpg" alt="Bitcoin Don’t Trust Verify T-Shirt" loading="lazy" width="800" height="800">
+        <div class="ff-shop-info">
+          <span class="ff-shop-title">Bitcoin Don’t Trust Verify T-Shirt</span>
+          <span class="ff-shop-sub">Unisex tee</span>
+          <span class="ff-shop-price">$19.99 – $23.99</span>
+        </div>
+      </a>
+
+      <a href="https://finderfound.printify.me/product/35933431" class="ff-shop-item" target="_blank" rel="noopener">
+        <img src="assets/shop/hodl-pixel-tee.jpg" alt="HODL Bitcoin OG Pixel Tee" loading="lazy" width="800" height="800">
+        <div class="ff-shop-info">
+          <span class="ff-shop-title">HODL Bitcoin OG Pixel Tee</span>
+          <span class="ff-shop-sub">Unisex tee</span>
+          <span class="ff-shop-price">$23.99</span>
+        </div>
+      </a>
+
+      <a href="https://finderfound.printify.me/product/35934100" class="ff-shop-item" target="_blank" rel="noopener">
+        <img src="assets/shop/dog-tee.jpg" alt="No Team. No Presale. Just DOG. Tee" loading="lazy" width="800" height="800">
+        <div class="ff-shop-info">
+          <span class="ff-shop-title">No Team. No Presale. Just DOG. Tee</span>
+          <span class="ff-shop-sub">Unisex tee</span>
+          <span class="ff-shop-price">$23.99</span>
+        </div>
+      </a>
+
+      <a href="https://finderfound.printify.me/product/35933659" class="ff-shop-item" target="_blank" rel="noopener">
+        <img src="assets/shop/orange-btc-left-chest-tee.jpg" alt="Stack Sats Stay Humble Orange ₿ Left Chest Tee" loading="lazy" width="800" height="800">
+        <div class="ff-shop-info">
+          <span class="ff-shop-title">Stack Sats Stay Humble Orange ₿ Left Chest Tee</span>
+          <span class="ff-shop-sub">Unisex tee, back print</span>
+          <span class="ff-shop-price">$26.99</span>
+        </div>
+      </a>
+
+      <a href="https://finderfound.printify.me/product/35932917" class="ff-shop-item" target="_blank" rel="noopener">
+        <img src="assets/shop/stack-sats-hoodie.jpg" alt="Stack Sats Hoodie" loading="lazy" width="800" height="800">
+        <div class="ff-shop-info">
+          <span class="ff-shop-title">Stack Sats Hoodie</span>
+          <span class="ff-shop-sub">Unisex heavy blend hoodie</span>
+          <span class="ff-shop-price">$41.99</span>
+        </div>
+      </a>
+
+      <a href="https://finderfound.printify.me/product/35932741" class="ff-shop-item" target="_blank" rel="noopener">
+        <img src="assets/shop/keys-cup-mug.jpg" alt="Not Your Keys, Not Your Cup Mug" loading="lazy" width="800" height="800">
+        <div class="ff-shop-info">
+          <span class="ff-shop-title">Not Your Keys, Not Your Cup Mug</span>
+          <span class="ff-shop-sub">Two-sided ceramic mug</span>
+          <span class="ff-shop-price">$11.99</span>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="ff-shop-cta">
+      <a href="https://finderfound.printify.me" class="ff-btn ff-primary" target="_blank" rel="noopener">visit the full shop →</a>
+    </div>
+    <p class="ff-shop-note">More designs coming soon.</p>
+  </section>
+
+</body>
+</html>
