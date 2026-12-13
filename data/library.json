@@ -651,5 +651,1619 @@
       "note": "Curated essays and collections of public-domain art and literature."
     }
   ],
-  "collectedArtists": []
+  "collectedArtists": [
+    {
+      "name": "3D'EricOkie",
+      "handle": "3dOrdinalClub",
+      "xUrl": "https://x.com/3dOrdinalClub",
+      "note": "3D skull collection (multiple held)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2111951717147300295",
+          "date": "2026-10-18"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2040240707974365363",
+          "date": "2026-04-04"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "xy_anon",
+      "handle": "xy_anon",
+      "xUrl": "https://x.com/xy_anon",
+      "note": "Animated art pieces (first one picked up; gifted one)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2093834121415913551",
+          "date": "2026-08-29"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2058988803868512651",
+          "date": "2026-05-25"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Crypt Social Club",
+      "handle": "cryptsocialclub",
+      "xUrl": "https://x.com/cryptsocialclub",
+      "note": "Crypt Social Club card (used in game)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2099167173058912521",
+          "date": "2026-09-13"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2012556609705353513",
+          "date": "2026-01-17"
+        }
+      ],
+      "portfolio": "https://cryptsocialclub.io",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Spek Leone",
+      "handle": "LeoneSpek",
+      "xUrl": "https://x.com/LeoneSpek",
+      "note": "Glitch art (picked up eight)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1911754482918056275",
+          "date": "2025-04-14"
+        }
+      ],
+      "portfolio": "https://linktr.ee/LeoneSpek",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "a KID called BEAST",
+      "handle": "akidcalledbeast",
+      "xUrl": "https://x.com/akidcalledbeast",
+      "note": "\"My first @akidcalledbeast\" (A Kid Called Beast)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2068408774977548570",
+          "date": "2026-06-20"
+        }
+      ],
+      "portfolio": "https://www.akidcalledbeast.com",
+      "lastActive": "2026-12-09",
+      "active": true
+    },
+    {
+      "name": "Alien Buddy Buds",
+      "handle": "AlienBuddyBuds",
+      "xUrl": "https://x.com/AlienBuddyBuds",
+      "note": "Signed sketch (Catalien) + ABB pieces",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2083611837338456162",
+          "date": "2026-08-01"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2014758876701458609",
+          "date": "2026-01-23"
+        }
+      ],
+      "portfolio": "https://linktr.ee/cheekyjuice",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "ArieteDot",
+      "handle": "ArieteDot",
+      "xUrl": "https://x.com/ArieteDot",
+      "note": "Runiskul / Ape Brothers (Ordskul)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2090604837557682421",
+          "date": "2026-08-21"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2069857074066997417",
+          "date": "2026-06-24"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "Artoonty",
+      "handle": "artoonty",
+      "xUrl": "https://x.com/artoonty",
+      "note": "Hand-drawn originals with matching digital collectibles (Polygon + RWA)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2113996007818015123",
+          "date": "2026-10-24"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2076072742051295269",
+          "date": "2026-07-11"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2073801441353863402",
+          "date": "2026-07-05"
+        }
+      ],
+      "portfolio": "https://linktr.ee/artoonty",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Artserge",
+      "handle": "msergisonmain",
+      "xUrl": "https://x.com/msergisonmain",
+      "note": "\"Genesis piece from your work in my collection\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1988651743937495498",
+          "date": "2025-11-12"
+        }
+      ],
+      "portfolio": "https://solo.to/artserge",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "Bitcoin_apex",
+      "handle": "bitcoin__apex",
+      "xUrl": "https://x.com/bitcoin__apex",
+      "note": "Limited fine print(s), ordered and framed",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2131656854228865470",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2020698890031509895",
+          "date": "2026-02-09"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Buzzin Erik",
+      "handle": "BuzzinErik",
+      "xUrl": "https://x.com/BuzzinErik",
+      "note": "Hand-made ceramic piece via drip.haus",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1939065014478119196",
+          "date": "2025-06-28"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1854961201769218049",
+          "date": "2024-11-08"
+        }
+      ],
+      "portfolio": "https://drip.haus/buzzinerik",
+      "lastActive": "2025-12-30",
+      "active": false
+    },
+    {
+      "name": "Byron",
+      "handle": "ArtistByron",
+      "xUrl": "https://x.com/ArtistByron",
+      "note": "13 Skulls / block-shaped skulls inscribed on Bitcoin (OrdDropz)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2101844457729458546",
+          "date": "2026-09-21"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2101768648448954551",
+          "date": "2026-09-20"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Cassandra Club (mint is live)",
+      "handle": "cassandra_club",
+      "xUrl": "https://x.com/cassandra_club",
+      "note": "Public-phase mint to support",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1779977094211985656",
+          "date": "2024-04-15"
+        }
+      ],
+      "portfolio": "https://discord.com/invite/SyCHdBznPu",
+      "lastActive": "2024-06-01",
+      "active": false
+    },
+    {
+      "name": "Chesst",
+      "handle": "glitchesst",
+      "xUrl": "https://x.com/glitchesst",
+      "note": "Inscription collected on OrdDropz; custom piece",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2106117741778202812",
+          "date": "2026-10-02"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2093865940421144798",
+          "date": "2026-08-30"
+        }
+      ],
+      "portfolio": "https://orduniverse.com/",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Cr00ts-X | Skully-X",
+      "handle": "Cr00tsNFT",
+      "xUrl": "https://x.com/Cr00tsNFT",
+      "note": "First 3 minted during WL",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1790751743577399296",
+          "date": "2024-05-15"
+        }
+      ],
+      "portfolio": "https://dna.degengames.ca",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Creepy Steve",
+      "handle": "NFCreeps",
+      "xUrl": "https://x.com/NFCreeps",
+      "note": "Slasher Babies: original purchased + physical card pack from the v2 mint; original sketch card",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2129259911011823696",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2117783808263041205",
+          "date": "2026-11-04"
+        }
+      ],
+      "portfolio": "https://linktr.ee/nonfungiblecreeps",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "CRYPTO PILLS",
+      "handle": "TheCryptoPills",
+      "xUrl": "https://x.com/TheCryptoPills",
+      "note": "The Crypto Pills (some of first ordinals inscribed)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2100039564190511380",
+          "date": "2026-09-16"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1879527875663061412",
+          "date": "2025-01-15"
+        }
+      ],
+      "portfolio": "https://linktr.ee/thecryptopills",
+      "lastActive": "2026-12-10",
+      "active": true
+    },
+    {
+      "name": "D3fenders | Web 3 Security Co",
+      "handle": "D3fenders",
+      "xUrl": "https://x.com/D3fenders",
+      "note": "Axos on Avalanche (minted)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1992016598119677959",
+          "date": "2025-11-21"
+        }
+      ],
+      "portfolio": "https://discord.gg/43taAwMVuS",
+      "lastActive": "2026-12-05",
+      "active": true
+    },
+    {
+      "name": "Daisy CSG",
+      "handle": "Daisyartss",
+      "xUrl": "https://x.com/Daisyartss",
+      "note": "Custom Classy Sassy Girls (CSG)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2102154597255217188",
+          "date": "2026-09-21"
+        }
+      ],
+      "portfolio": "https://linktr.ee/daisyarts",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Dead Ordinals",
+      "handle": "DeadOrdinals",
+      "xUrl": "https://x.com/DeadOrdinals",
+      "note": "Limited vinyl records + matching ordinals (ordered)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2057169702019895300",
+          "date": "2026-05-20"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2054996566541267282",
+          "date": "2026-05-14"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2025000130597077453",
+          "date": "2026-02-21"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Doodle",
+      "handle": "Doodlegenics",
+      "xUrl": "https://x.com/Doodlegenics",
+      "note": "Gifted piece + one swept off the floor",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2092386843048161599",
+          "date": "2026-08-25"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "DRILL CLUB",
+      "handle": "DrillClubNFT",
+      "xUrl": "https://x.com/DrillClubNFT",
+      "note": "Drill Club original art / grail",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1871363913025282507",
+          "date": "2024-12-24"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1768304723835162891",
+          "date": "2024-03-14"
+        }
+      ],
+      "lastActive": "2025-10-25",
+      "active": false
+    },
+    {
+      "name": "DUTCH",
+      "handle": "ArtistDutchArt_",
+      "xUrl": "https://x.com/ArtistDutchArt_",
+      "note": "Hand-painted hearts (Heart collection) originals received",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2062655976025792760",
+          "date": "2026-06-04"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2000047885271072864",
+          "date": "2025-12-14"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Eka Lestienne",
+      "handle": "ekavibes",
+      "xUrl": "https://x.com/ekavibes",
+      "note": "AR / multi-layer on-chain art collected",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2055828257090555978",
+          "date": "2026-05-17"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1975566433213161823",
+          "date": "2025-10-07"
+        }
+      ],
+      "portfolio": "https://linktr.ee/ekalest",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Empress Trash",
+      "handle": "EmpressTrash",
+      "xUrl": "https://x.com/EmpressTrash",
+      "note": "Art for Aliens (minted one + bought others)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1788985191647576071",
+          "date": "2024-05-10"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "FameLadySociety WE",
+      "handle": "FameLadySociety",
+      "xUrl": "https://x.com/FameLadySociety",
+      "note": "Fame Lady Society (first acquisition; 1mil $FAME Lady)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2108328853898658191",
+          "date": "2026-10-08"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2087387878133289356",
+          "date": "2026-08-12"
+        }
+      ],
+      "portfolio": "https://fameladysociety.com/",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Fox Goblin (Second Session Mint Live)",
+      "handle": "fox_goblin",
+      "xUrl": "https://x.com/fox_goblin",
+      "note": "Charity mint (minted 10, then 7 more)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1921061101636034773",
+          "date": "2025-05-10"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1915856824664052139",
+          "date": "2025-04-25"
+        }
+      ],
+      "portfolio": "https://foxgoblin.net/",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Ghosties | Mint Live",
+      "handle": "GhostiesOnPoly",
+      "xUrl": "https://x.com/GhostiesOnPoly",
+      "note": "1/1 Ghostie minted on Komet",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1725641503207215456",
+          "date": "2023-11-17"
+        }
+      ],
+      "portfolio": "https://linktr.ee/ghostiesonpoly",
+      "lastActive": "2024-04-15",
+      "active": false
+    },
+    {
+      "name": "HopefulofNFTs",
+      "handle": "HopefulofNFTs",
+      "xUrl": "https://x.com/HopefulofNFTs",
+      "note": "Skull art print (in wallet)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1917780615874936859",
+          "date": "2025-05-01"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Ice Girlz",
+      "handle": "IceGirlzNFT",
+      "xUrl": "https://x.com/IceGirlzNFT",
+      "note": "Holder; art drops received in wallet",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2126443878316400937",
+          "date": "2026-11-27"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2018017362591486384",
+          "date": "2026-02-01"
+        }
+      ],
+      "portfolio": "https://icegirlz.xyz/",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "Lady RedHorns",
+      "handle": "LRedhorns",
+      "xUrl": "https://x.com/LRedhorns",
+      "note": "Physical paintings with matching inscriptions (e.g. Forever Young, canvas)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2070356518420038083",
+          "date": "2026-06-26"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2018877023553507500",
+          "date": "2026-02-04"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1993172970433659338",
+          "date": "2025-11-25"
+        }
+      ],
+      "portfolio": "https://linktr.ee/ladyredhorns",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "Lordcalder.shield",
+      "handle": "lordcalder",
+      "xUrl": "https://x.com/lordcalder",
+      "note": "OrdDropz mint (\"I minted this one!\")",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2049675365006893294",
+          "date": "2026-04-30"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2048124296451821883",
+          "date": "2026-04-25"
+        }
+      ],
+      "portfolio": "https://opensea.io/collection/totemheadsbase",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Lunatics",
+      "handle": "LunaticsBTC",
+      "xUrl": "https://x.com/LunaticsBTC",
+      "note": "Lunatics collection (bought on secondary), 100+ mints on LunaLauncher",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1997381528406700377",
+          "date": "2025-12-06"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1993326594354827419",
+          "date": "2025-11-25"
+        }
+      ],
+      "portfolio": "https://ord.net/collection/lunatics",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "MadMisty (Instagram handle not given)",
+      "handle": null,
+      "xUrl": null,
+      "note": "Print from artist seen yearly at the Renaissance Festival",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2095876510699634831",
+          "date": "2026-09-04"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not on X; Instagram handle as stated in the post"
+    },
+    {
+      "name": "María ☾ ~ mamoresxiv",
+      "handle": "mamoresxiv",
+      "xUrl": "https://x.com/mamoresxiv",
+      "note": "Anime Breathe #222 (minted on Stargaze)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1943078325691281882",
+          "date": "2025-07-09"
+        }
+      ],
+      "portfolio": "https://linktr.ee/YumeriArt",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "MetaVixens",
+      "handle": "MetaVixensNFT",
+      "xUrl": "https://x.com/MetaVixensNFT",
+      "note": "MetaVixens: first OG Vixen, rumble Vixens (secondary), exclusives, physical prints",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2128622625614438479",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2113697642677211207",
+          "date": "2026-10-23"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1913409407737569310",
+          "date": "2025-04-19"
+        }
+      ],
+      "portfolio": "https://linktr.ee/metavixens",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Misty \"tangalay\" (Instagram, per post)",
+      "handle": null,
+      "xUrl": null,
+      "note": "Little watercolor scenes from a local Kansas City artist",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2058424011428622766",
+          "date": "2026-05-24"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2058424008249344381",
+          "date": "2026-05-24"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not on X; Instagram handle as stated in the post"
+    },
+    {
+      "name": "NakedNutzDAO",
+      "handle": "NakedNutzDAO",
+      "xUrl": "https://x.com/NakedNutzDAO",
+      "note": "Dark Witch collectible (Rarible)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1738338822277005817",
+          "date": "2023-12-22"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "NEET",
+      "handle": "NEETLabz",
+      "xUrl": "https://x.com/NEETLabz",
+      "note": "Original NEET Labz collection",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1811964635051930111",
+          "date": "2024-07-13"
+        }
+      ],
+      "lastActive": "2026-11-14",
+      "active": true
+    },
+    {
+      "name": "OGeeZclubNFT",
+      "handle": "OGeeZclubNFT",
+      "xUrl": "https://x.com/OGeeZclubNFT",
+      "note": "OGeeZ (minted)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1784381514953691226",
+          "date": "2024-04-28"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "OrdUniverse",
+      "handle": "OrdUniverse",
+      "xUrl": "https://x.com/OrdUniverse",
+      "note": "Iconic Anomalies (Kin) Rootdream Child; custom 1/1 Anomaly",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2102033925291843622",
+          "date": "2026-09-21"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2073151332781814154",
+          "date": "2026-07-03"
+        }
+      ],
+      "portfolio": "https://ord.net/creator/OrdUniverse",
+      "lastActive": "2026-12-12",
+      "active": true
+    },
+    {
+      "name": "Pablo OTR",
+      "handle": "Pablo_OTR",
+      "xUrl": "https://x.com/Pablo_OTR",
+      "note": "Pablo On The Run piece, \"Added this one to my collection\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2050225074314301657",
+          "date": "2026-05-01"
+        }
+      ],
+      "portfolio": "https://opensea.io/collection/pablo-on-the-run?sortBy=created_date&sortDire=&sortDirection=desc",
+      "lastActive": "2026-06-12",
+      "active": false
+    },
+    {
+      "name": "Payens",
+      "handle": "CrusadeStudios",
+      "xUrl": "https://x.com/CrusadeStudios",
+      "note": "3D knights collection (1 minted)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2028163161589690464",
+          "date": "2026-03-01"
+        }
+      ],
+      "portfolio": "https://armory.crusadestudios.com/",
+      "lastActive": "2026-09-19",
+      "active": true
+    },
+    {
+      "name": "Peachy Squad",
+      "handle": "peachysquad_nft",
+      "xUrl": "https://x.com/peachysquad_nft",
+      "note": "\"Another grail in my collection\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1925513171668017268",
+          "date": "2025-05-22"
+        }
+      ],
+      "portfolio": "https://linktr.ee/lilypoe_art",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Planets",
+      "handle": "PlanetsBitcoin",
+      "xUrl": "https://x.com/PlanetsBitcoin",
+      "note": "Planets (minted first set; later a 4-pack via trade)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2105693845694333125",
+          "date": "2026-10-01"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1915176620748423321",
+          "date": "2025-04-23"
+        }
+      ],
+      "portfolio": "https://ordinal.io/command",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "pq",
+      "handle": "pq_csykes",
+      "xUrl": "https://x.com/pq_csykes",
+      "note": "Minted (9th, pure evil series)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1996755688094384344",
+          "date": "2025-12-05"
+        }
+      ],
+      "portfolio": "https://steadylabs.design",
+      "lastActive": "2026-12-07",
+      "active": true
+    },
+    {
+      "name": "RosiesFaeries (Instagram, per post)",
+      "handle": null,
+      "xUrl": null,
+      "note": "Handmade faery piece from renfest",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2061993229797453892",
+          "date": "2026-06-03"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not on X; Instagram handle as stated in the post"
+    },
+    {
+      "name": "Snoozies",
+      "handle": "snooziesNFT",
+      "xUrl": "https://x.com/snooziesNFT",
+      "note": "One Snoozie (minted on Abstract)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2049454516291228070",
+          "date": "2026-04-29"
+        }
+      ],
+      "portfolio": "https://snoozies.xyz",
+      "lastActive": "2026-11-23",
+      "active": true
+    },
+    {
+      "name": "solanapoet",
+      "handle": "solanapoet",
+      "xUrl": "https://x.com/solanapoet",
+      "note": "Early drip.haus NFTs, first coffee table book, signed prints",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2100303635125072221",
+          "date": "2026-09-16"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1865993208250892441",
+          "date": "2024-12-09"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "Soulmate | SBE Founder",
+      "handle": "Soulmate889",
+      "xUrl": "https://x.com/Soulmate889",
+      "note": "Stylish Baby Elephants (1/1 hand drawn)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2092800379054391665",
+          "date": "2026-08-27"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2018114221456982324",
+          "date": "2026-02-02"
+        }
+      ],
+      "portfolio": "https://linktr.ee/soulmate88989",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "SYNTHTOPIA",
+      "handle": "synthtopiaworld",
+      "xUrl": "https://x.com/synthtopiaworld",
+      "note": "Synthtopia NFT bought",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2094864444480430330",
+          "date": "2026-09-01"
+        }
+      ],
+      "portfolio": "https://www.synthtopia.world",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Taproot Witches",
+      "handle": "TaprootWitches",
+      "xUrl": "https://x.com/TaprootWitches",
+      "note": "Taproot Witches (bought on secondary / Magic Eden)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2131534908145242473",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1992026065389424843",
+          "date": "2025-11-22"
+        }
+      ],
+      "lastActive": "2026-12-06",
+      "active": true
+    },
+    {
+      "name": "The Cronos Eagle's",
+      "handle": "TheCronosEagles",
+      "xUrl": "https://x.com/TheCronosEagles",
+      "note": "Cronos Eagles (minted, staking)",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2081176939314757710",
+          "date": "2026-07-26"
+        }
+      ],
+      "portfolio": "https://discord.com/invite/gAbvAK26RR",
+      "lastActive": "2026-12-10",
+      "active": true
+    },
+    {
+      "name": "The GoodFellas",
+      "handle": "GoodFellasNFT",
+      "xUrl": "https://x.com/GoodFellasNFT",
+      "note": "Artist Incubator drops; signed #21 print",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1984308015860707735",
+          "date": "2025-10-31"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1883680891597357387",
+          "date": "2025-01-27"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "theartist",
+      "handle": "TheArtistBTC",
+      "xUrl": "https://x.com/TheArtistBTC",
+      "note": "Physical prints ordered via LunaLauncher",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1989204090291904691",
+          "date": "2025-11-14"
+        }
+      ],
+      "portfolio": "https://spamthechain.com/launchpad/drop/dump-my-bags",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "ThePinkyvision",
+      "handle": "ThePinkyvision",
+      "xUrl": "https://x.com/ThePinkyvision",
+      "note": "Physical prints ordered via LunaLauncher; signed print mint",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1989204090291904691",
+          "date": "2025-11-14"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1975748461585715274",
+          "date": "2025-10-08"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "Todd McFarlane",
+      "handle": "Todd_McFarlane",
+      "xUrl": "https://x.com/Todd_McFarlane",
+      "note": "Digital art releases on drip.haus",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1999293359597453578",
+          "date": "2025-12-12"
+        }
+      ],
+      "portfolio": "https://linktr.ee/toddmcfarlane",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "Viola MissCode",
+      "handle": "ViolaMissCode",
+      "xUrl": "https://x.com/ViolaMissCode",
+      "note": "Limited print minted; dragon print / Inside US",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2051788468754465174",
+          "date": "2026-05-05"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1901319101261242831",
+          "date": "2025-03-16"
+        }
+      ],
+      "portfolio": "https://ordinals.com/inscription/2ce418f8a0e974aa20b854d5481434e075522bdc6624e02b3a4da9b6f71f13a1i0",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Woody Woodward Illustration (Commissions open)",
+      "handle": "Woody_art",
+      "xUrl": "https://x.com/Woody_art",
+      "note": "Local author/artist; \"His art I've collected\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2127840414673903699",
+          "date": "2026-12-01"
+        }
+      ],
+      "portfolio": "https://bmwoodward2016.wixsite.com/woody",
+      "lastActive": "2026-12-05",
+      "active": true
+    },
+    {
+      "name": "xeriesjame",
+      "handle": "xeriesjame_art",
+      "xUrl": "https://x.com/xeriesjame_art",
+      "note": "\"First artist I've collected this style of art from\"; minted two extra",
+      "confidence": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2102977862366372300",
+          "date": "2026-09-24"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1854531406690435362",
+          "date": "2024-11-07"
+        }
+      ],
+      "portfolio": "https://linktr.ee/xeriesjame",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "richbi11",
+      "handle": "richbi11",
+      "xUrl": "https://x.com/richbi11",
+      "note": "Minted on OrdDropz (purple Halo, golden crown); Bitcoin Mix Tape",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2108732599598194971",
+          "date": "2026-10-10"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2028164202624319497",
+          "date": "2026-03-01"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "MrShiddy",
+      "handle": "MrShiddy",
+      "xUrl": "https://x.com/MrShiddy",
+      "note": "Minted on a hitman sat (reply on his post)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2107636795181593072",
+          "date": "2026-10-07"
+        }
+      ],
+      "portfolio": "https://primetriad.com",
+      "lastActive": "2026-11-13",
+      "active": true
+    },
+    {
+      "name": "OrdiMutants",
+      "handle": "OrdiMutants",
+      "xUrl": "https://x.com/OrdiMutants",
+      "note": "Ordi Mutants (obtained via offer/trade)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2106114121552818312",
+          "date": "2026-10-02"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2105790399633871208",
+          "date": "2026-10-01"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Songs Of Eden MiDi Punkz Fam",
+      "handle": "SongsOfEden",
+      "xUrl": "https://x.com/SongsOfEden",
+      "note": "Ordered a vinyl record",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2116322080358641915",
+          "date": "2026-10-31"
+        }
+      ],
+      "portfolio": "https://www.songsofeden.com/",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "BRICK",
+      "handle": "BrickRoss_NFT",
+      "xUrl": "https://x.com/BrickRoss_NFT",
+      "note": "Minted one on a vintage 666 sat (thread tagging him)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2068842576510124055",
+          "date": "2026-06-21"
+        }
+      ],
+      "portfolio": "https://ord-dropz.xyz/secondary/collections/brickhedz",
+      "lastActive": "2026-12-11",
+      "active": true
+    },
+    {
+      "name": "3Dadz",
+      "handle": "3Dadz_",
+      "xUrl": "https://x.com/3Dadz_",
+      "note": "Added to collection",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1790437948959113458",
+          "date": "2024-05-14"
+        }
+      ],
+      "portfolio": "https://www.letsgetsoberapp.ca/",
+      "lastActive": "2026-10-25",
+      "active": true
+    },
+    {
+      "name": "Ana",
+      "handle": "theinkedminkNFT",
+      "xUrl": "https://x.com/theinkedminkNFT",
+      "note": "First piece displayed (reply on a post tagging theinkedminkNFT and MetaVixens)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2056823552196977061",
+          "date": "2026-05-19"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2055828870486483353",
+          "date": "2026-05-17"
+        }
+      ],
+      "portfolio": "https://metavixens.io/",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "ANON",
+      "handle": "Animated_Nature",
+      "xUrl": "https://x.com/Animated_Nature",
+      "note": "Animated pieces collected",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2030690545342005706",
+          "date": "2026-03-08"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Barto.base.eth",
+      "handle": "bartofrenchking",
+      "xUrl": "https://x.com/bartofrenchking",
+      "note": "\"Different from the rest in my collection\"",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1786490304326975980",
+          "date": "2024-05-03"
+        }
+      ],
+      "lastActive": "2026-09-09",
+      "active": false
+    },
+    {
+      "name": "cockyjuiceABBs",
+      "handle": "cockyjuiceABBs",
+      "xUrl": "https://x.com/cockyjuiceABBs",
+      "note": "\"My first ABB\" (Pumpkin head, Cat alien)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2083611837338456162",
+          "date": "2026-08-01"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "Creator",
+      "handle": "CreatorBitcoin",
+      "xUrl": "https://x.com/CreatorBitcoin",
+      "note": "Planets creator; minted one per Planet held",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2078517051115942245",
+          "date": "2026-07-18"
+        }
+      ],
+      "portfolio": "https://ordinal.io",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Dads",
+      "handle": "polygondads",
+      "xUrl": "https://x.com/polygondads",
+      "note": "Minted Moms (Polygon Dads)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1732533313833717772",
+          "date": "2023-12-06"
+        }
+      ],
+      "portfolio": "https://polygondads.com/",
+      "lastActive": "2026-08-12",
+      "active": false
+    },
+    {
+      "name": "DateDiver17_",
+      "handle": "DateDiver17_",
+      "xUrl": "https://x.com/DateDiver17_",
+      "note": "\"Minted one after seeing this post\"",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2064834073046974664",
+          "date": "2026-06-10"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "Dethlord Productions",
+      "handle": "DJ_Dethlord",
+      "xUrl": "https://x.com/DJ_Dethlord",
+      "note": "\"Collected the art!\" / \"favorites in my collection\"",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1853846609286570310",
+          "date": "2024-11-05"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1816276917286494466",
+          "date": "2024-07-25"
+        }
+      ],
+      "portfolio": "https://youtube.com/@DethlordProductions?si=d0oVKCtS-NlwYfLF",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Emil MTO",
+      "handle": "Emilmto",
+      "xUrl": "https://x.com/Emilmto",
+      "note": "\"Colors from you in my collection\"; custom digital original",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2003565400039256073",
+          "date": "2025-12-23"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2002792556955152393",
+          "date": "2025-12-21"
+        }
+      ],
+      "portfolio": "https://linktr.ee/emilmto",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "House_of_skull",
+      "handle": "House_of_skull",
+      "xUrl": "https://x.com/House_of_skull",
+      "note": "House of Skulls #118, #5181, #3546, #2929 purchased",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1811098317486706913",
+          "date": "2024-07-10"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "Jorge",
+      "handle": "Pjorge_M",
+      "xUrl": "https://x.com/Pjorge_M",
+      "note": "NOSTALGIA skull art (first AVAX NFT, Salvor)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1915515509455409434",
+          "date": "2025-04-24"
+        }
+      ],
+      "portfolio": "https://ko-fi.com/jorgedesigns",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Lama Inu Collectiva",
+      "handle": "LamaInuC",
+      "xUrl": "https://x.com/LamaInuC",
+      "note": "Doodle Llama #368 (minted)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1773816142697574441",
+          "date": "2024-03-29"
+        }
+      ],
+      "portfolio": "https://lamainucollectiva.xyz/",
+      "lastActive": "2025-01-08",
+      "active": false
+    },
+    {
+      "name": "mallow",
+      "handle": "mallowdotart",
+      "xUrl": "https://x.com/mallowdotart",
+      "note": "\"Got one!\" (Mallow mint)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1929363340955967981",
+          "date": "2025-06-02"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "OGDad",
+      "handle": "OGDAD__",
+      "xUrl": "https://x.com/OGDAD__",
+      "note": "\"Holding every one I've minted or bought on secondary\"",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2116401617285063094",
+          "date": "2026-10-31"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "ordskul",
+      "handle": "ordskul",
+      "xUrl": "https://x.com/ordskul",
+      "note": "Ordskul (free-to-collect apple piece)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2096379688914419788",
+          "date": "2026-09-05"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2090604837557682421",
+          "date": "2026-08-21"
+        }
+      ],
+      "lastActive": null,
+      "active": null,
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+    },
+    {
+      "name": "ShadowMan || Minting Now",
+      "handle": "ShadowMan_NFT",
+      "xUrl": "https://x.com/ShadowMan_NFT",
+      "note": "ShadowMan mint (found on Komet)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1747045687609463087",
+          "date": "2024-01-15"
+        }
+      ],
+      "portfolio": "https://linktr.ee/ShadowManClub",
+      "lastActive": "2024-06-02",
+      "active": false
+    },
+    {
+      "name": "TheMisfits",
+      "handle": "TheMisfits___",
+      "xUrl": "https://x.com/TheMisfits___",
+      "note": "Same reply as OGDAD__ (tagged both)",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2116401617285063094",
+          "date": "2026-10-31"
+        }
+      ],
+      "portfolio": "https://linktr.ee/themisfits___",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "ACID",
+      "handle": "ACIDstronaut",
+      "xUrl": "https://x.com/ACIDstronaut",
+      "note": "Intended to collect (neon skull work)",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2070279309982343399",
+          "date": "2026-06-25"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2048777610180894800",
+          "date": "2026-04-27"
+        }
+      ],
+      "portfolio": "https://linktr.ee/acidstronaut",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Dan Kent",
+      "handle": "DanKentBuilds",
+      "xUrl": "https://x.com/DanKentBuilds",
+      "note": "Tagged in MetaVixens print reply",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2113697642677211207",
+          "date": "2026-10-23"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Enchanted Miners",
+      "handle": "enchanted_nfts",
+      "xUrl": "https://x.com/enchanted_nfts",
+      "note": "Blind box order / print",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2104608368887574605",
+          "date": "2026-09-28"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2073107064952406063",
+          "date": "2026-07-03"
+        }
+      ],
+      "portfolio": "https://linktr.ee/enchantedminers",
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Jilly Snipes",
+      "handle": "JillyRappaport",
+      "xUrl": "https://x.com/JillyRappaport",
+      "note": "\"Honored to hold her in my collection\" (Fame Lady, tagged)",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2088041674786095345",
+          "date": "2026-08-13"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "Pixelated Apes",
+      "handle": "pixelated_apes",
+      "xUrl": "https://x.com/pixelated_apes",
+      "note": "\"My APES\"",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1763983229915140106",
+          "date": "2024-03-02"
+        }
+      ],
+      "portfolio": "https://linktr.ee/PixelatedApes",
+      "lastActive": "2024-04-15",
+      "active": false
+    },
+    {
+      "name": "Space Monkey",
+      "handle": "Katman069",
+      "xUrl": "https://x.com/Katman069",
+      "note": "Reply tagging him on a physical-art thread",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2102972671751537092",
+          "date": "2026-09-24"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    },
+    {
+      "name": "SuperButtsNFT",
+      "handle": "SuperButtsNFT",
+      "xUrl": "https://x.com/SuperButtsNFT",
+      "note": "Shows SuperButts drops in collection",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/1876840323038495169",
+          "date": "2025-01-08"
+        }
+      ],
+      "portfolio": "https://super-butts.nfts2.me/",
+      "lastActive": "2026-07-10",
+      "active": false
+    },
+    {
+      "name": "Tbdoubleu",
+      "handle": "Tbdoubleu",
+      "xUrl": "https://x.com/Tbdoubleu",
+      "note": "\"One of my first physicals correlated with an Ordinal\" (tagged with Katman069/ArtistDutchArt_)",
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2099511990225912228",
+          "date": "2026-09-14"
+        }
+      ],
+      "lastActive": "2026-12-13",
+      "active": true
+    }
+  ]
 }

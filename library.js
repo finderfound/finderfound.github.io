@@ -75,9 +75,29 @@
       box.appendChild(el('p', null, 'Coming soon: a showcase of artists from my collection, each linking out to their own pages. (Placeholder: no artists added yet.)'));
       return box;
     }
+    box.appendChild(el('p', null, list.length + ' artists whose work I have collected. Each links to their own page.'));
     var g = el('div', 'ff-lib-artists-grid');
     list.forEach(function (x) {
-      var a = card({ url: x.url, type: 'reference', platform: x.platform || 'Web', title: x.name, note: x.note || '' });
+      var isLink = !!x.xUrl;
+      var a = el(isLink ? 'a' : 'div', 'ff-lib-card ff-lib-artist');
+      if (isLink) { a.href = x.xUrl; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      var meta = el('div', 'ff-lib-meta');
+      meta.appendChild(el('span', 'ff-lib-type ff-type-reference', 'Artist'));
+      meta.appendChild(el('span', 'ff-lib-platform', x.handle ? '@' + x.handle : 'not on X'));
+      a.appendChild(meta);
+      a.appendChild(el('div', 'ff-lib-title', x.name));
+      a.appendChild(el('div', 'ff-lib-note', x.note || ''));
+      var tags = el('div', 'ff-lib-tags');
+      if (x.confidence && x.confidence !== 'high') tags.appendChild(el('span', 'ff-tag ff-tag-confirm', 'to confirm'));
+      if (x.active === false) tags.appendChild(el('span', 'ff-tag ff-tag-quiet', 'quiet 90+ days'));
+      if (x.profileStatus && x.handle) tags.appendChild(el('span', 'ff-tag ff-tag-quiet', 'profile not found'));
+      if (tags.childNodes.length) a.appendChild(tags);
+      if (x.portfolio) {
+        var p = el('span', 'ff-lib-host', hostOf(x.portfolio) + ' \u2197');
+        a.appendChild(p);
+      } else if (isLink) {
+        a.appendChild(el('div', 'ff-lib-host', 'x.com/' + x.handle + ' \u2197'));
+      }
       g.appendChild(a);
     });
     box.appendChild(g);

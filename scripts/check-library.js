@@ -47,8 +47,25 @@ lib.entries.forEach((e, i) => {
   }
 });
 
+const CONF = ['high', 'medium', 'low'];
+const handles = new Set();
+(lib.collectedArtists || []).forEach((a, i) => {
+  const label = 'artist #' + (i + 1) + ' "' + (a.name || '?') + '"';
+  if (!a.name || !a.note) problems.push(label + ': missing name or note');
+  if (!CONF.includes(a.confidence)) problems.push(label + ': bad confidence ' + a.confidence);
+  if (!Array.isArray(a.evidence) || !a.evidence.length) problems.push(label + ': missing evidence');
+  if (a.xUrl) {
+    if (!/^https:\/\/x\.com\/[A-Za-z0-9_]{1,15}$/.test(a.xUrl)) problems.push(label + ': bad xUrl ' + a.xUrl);
+    const h = a.xUrl.split('/').pop().toLowerCase();
+    if (handles.has(h)) problems.push(label + ': DUPLICATE artist handle ' + h);
+    handles.add(h);
+  }
+  if (a.portfolio && !/^https:\/\//.test(a.portfolio)) problems.push(label + ': portfolio must be https');
+  if (a.portfolio) { try { const n = normalizeUrl(a.portfolio); if (seen.has(n)) problems.push(label + ': portfolio duplicates ' + seen.get(n)); } catch (err) { problems.push(label + ': invalid portfolio'); } }
+});
+
 if (problems.length) {
   console.error('library.json problems:\n - ' + problems.join('\n - '));
   process.exit(1);
 }
-console.log('library.json OK: ' + lib.entries.length + ' entries, ' + seen.size + ' unique URLs');
+console.log('library.json OK: ' + lib.entries.length + ' entries, ' + seen.size + ' unique URLs, ' + (lib.collectedArtists || []).length + ' collected artists');
