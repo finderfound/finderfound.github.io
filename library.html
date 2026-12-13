@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>finderfound // library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A link-only library of free and open-source resources: permaculture, natural building, sustainable home tech, open-source machines and AI, and art." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    .ff-lib { padding: 60px 7vw 80px; position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; }
+    .ff-lib h1 { font-size: clamp(1.85rem, 3.8vw, 2.6rem); margin: 0 0 8px; text-align: center; }
+    .ff-lib-intro { text-align: center; color: var(--muted); max-width: 640px; margin: 0 auto 30px; font-size: 1rem; line-height: 1.55; }
+    .ff-lib-intro strong { color: var(--fg); font-weight: 600; }
+
+    .ff-lib-controls { display: flex; flex-direction: column; gap: 14px; margin-bottom: 30px; }
+    .ff-lib-controls > * { min-width: 0; max-width: 100%; }
+    .ff-lib-search { width: 100%; max-width: 520px; margin: 0 auto; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--border-soft); background: #0a0c1f; color: var(--fg); font: inherit; font-size: 0.95rem; }
+    .ff-lib-search::placeholder { color: var(--muted); }
+    .ff-lib-search:focus { outline: none; border-color: rgba(77,242,194,0.45); box-shadow: 0 0 0 3px rgba(77,242,194,0.12); }
+    .ff-lib-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .ff-lib-chip { font: inherit; font-size: 0.82rem; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border-soft); background: #0a0c1f; color: var(--muted); cursor: pointer; transition: color var(--transition-fast), border-color 0.2s ease, background 0.2s ease; }
+    .ff-lib-chip:hover { color: var(--fg); border-color: rgba(255,255,255,0.2); }
+    .ff-lib-chip[aria-pressed="true"], .ff-lib-chip[aria-selected="true"] { color: #02030a; background: linear-gradient(115deg, var(--accent), var(--accent-3)); border-color: transparent; font-weight: 600; }
+    .ff-lib-chip small { opacity: 0.7; margin-left: 4px; }
+    .ff-lib-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .ff-lib-status { text-align: center; color: var(--muted); font-size: 0.85rem; min-height: 1.2em; margin-bottom: 8px; }
+
+    .ff-lib-section { margin-bottom: 44px; }
+    .ff-lib-section h2 { font-size: 1.35rem; margin: 0 0 4px; }
+    .ff-lib-blurb { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; max-width: 720px; line-height: 1.5; }
+    .ff-lib-grid > * { min-width: 0; }
+    .ff-lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .ff-lib-card { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 16px; border-radius: var(--radius-lg); border: 1px solid var(--border-soft); background: #0a0c1f; color: var(--fg); text-decoration: none; transition: transform 0.25s cubic-bezier(0.23,1,0.32,1), border-color 0.2s ease, box-shadow 0.25s ease; }
+    .ff-lib-card:hover, .ff-lib-card:focus-visible { transform: translateY(-3px); border-color: rgba(77,242,194,0.35); box-shadow: 0 8px 30px rgba(77,242,194,0.1); outline: none; }
+    .ff-lib-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.74rem; color: var(--muted); }
+    .ff-lib-type { padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; font-weight: 600; letter-spacing: 0.03em; white-space: nowrap; }
+    .ff-type-playlist { color: var(--accent-2); }
+    .ff-type-community { color: var(--accent); }
+    .ff-type-guide { color: #ffd166; }
+    .ff-type-reference { color: var(--accent-3); }
+    .ff-type-tool { color: #c084fc; }
+    .ff-lib-platform { text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ff-lib-title { font-weight: 600; font-size: 1rem; line-height: 1.3; }
+    .ff-lib-note { color: var(--muted); font-size: 0.86rem; line-height: 1.45; }
+    .ff-lib-host { margin-top: auto; padding-top: 4px; font-size: 0.75rem; color: rgba(139,144,176,0.8); word-break: break-all; }
+
+    .ff-lib-artists { margin-top: 18px; padding: 18px 20px; border-radius: var(--radius-lg); border: 1px dashed rgba(192,132,252,0.55); background: rgba(192,132,252,0.05); }
+    .ff-lib-artists h3 { margin: 0 0 6px; font-size: 1.05rem; color: #c084fc; }
+    .ff-lib-artists p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+    .ff-lib-artists-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+
+    .ff-lib-empty { text-align: center; color: var(--muted); padding: 40px 0; }
+    .ff-lib-footer { text-align: center; color: var(--muted); font-size: 0.82rem; max-width: 620px; margin: 10px auto 0; line-height: 1.55; }
+
+    @media (max-width: 768px) {
+      .ff-lib { padding: 40px 5vw 60px; }
+      .ff-lib-chip { font-size: 0.78rem; padding: 6px 12px; }
+    }
+    @media (max-width: 480px) {
+      .ff-lib-grid { grid-template-columns: 1fr; }
+      .site-header { flex-wrap: wrap; gap: 8px; }
+    }
+  </style>
+</head>
+<body class="ff-body">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">✦</span>
+      <span class="logo-text">finderfound</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">home</a>
+      <a href="art.html">art</a>
+      <a href="shop.html">shop</a>
+      <a href="library.html">library</a>
+    </nav>
+  </header>
+
+  <!-- LIBRARY -->
+  <main class="ff-lib">
+    <h1>The <span class="ff-accent">Library</span></h1>
+    <p class="ff-lib-intro">
+      A hand-picked, <strong>link-only</strong> library of free and open-source knowledge. Nothing here is copied or re-hosted:
+      every card points to the original creator, community or institution, so go give them the views, follows and credit.
+      Each link appears once, grouped by subject.
+    </p>
+
+    <div class="ff-lib-controls">
+      <input id="libSearch" class="ff-lib-search" type="search" placeholder="Search the library (e.g. cob, solar, robot, ceramics)" aria-label="Search the library" autocomplete="off" />
+      <div id="libTabs" class="ff-lib-tabs" role="group" aria-label="Subjects"></div>
+      <div id="libTypes" class="ff-lib-row" role="group" aria-label="Resource types"></div>
+    </div>
+
+    <div id="libStatus" class="ff-lib-status" aria-live="polite"></div>
+    <div id="libContent"><noscript><p class="ff-lib-empty">The library needs JavaScript to load its list.</p></noscript></div>
+
+    <p class="ff-lib-footer">
+      Links open in a new tab on the original site. Some sites (Reddit, certain universities and museums) block automated checkers
+      but work fine in a normal browser. Always check a source's own licence before reusing anything.
+    </p>
+  </main>
+
+  <script src="library.js"></script>
+</body>
+</html>

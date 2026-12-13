@@ -1,0 +1,655 @@
+{
+  "updated": "2026-12-13",
+  "categories": [
+    {
+      "id": "permaculture",
+      "title": "Permaculture & gardening",
+      "blurb": "Food forests, micro farms, soil and water: design courses, working sites and field-tested references."
+    },
+    {
+      "id": "building",
+      "title": "Natural & non-toxic building",
+      "blurb": "Cob, straw bale, rammed earth, earthbag, hempcrete, lime and earthen plasters, plus the codes and research behind healthy materials."
+    },
+    {
+      "id": "sustainable-tech",
+      "title": "Sustainable tech for existing homes",
+      "blurb": "Solar, batteries, microgrids, heat pumps, water catchment and monitoring that upgrade a house you already live in."
+    },
+    {
+      "id": "open-tech",
+      "title": "Open-source machines, robotics & AI",
+      "blurb": "Open hardware, farm robots and open models, with a focus on uses that help growers, builders and communities."
+    },
+    {
+      "id": "art",
+      "title": "Art: physical & digital",
+      "blurb": "Tools, courses and public-domain collections for making and exploring art, from clay and prints to Blender, code and Ordinals."
+    }
+  ],
+  "entries": [
+    {
+      "category": "permaculture",
+      "title": "Geoff Lawton – Online Permaculture Design Course Preview",
+      "url": "https://www.youtube.com/playlist?list=PL321kfqP1fZkopt0KZmnPMVHawu7qZzb9",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Clips from a full permaculture design course (compost, swales, earthworks), filmed on a working demonstration site. Channel: Discover Permaculture with Geoff Lawton."
+    },
+    {
+      "category": "permaculture",
+      "title": "Martin Crawford's Forest Garden (video tour)",
+      "url": "https://www.youtube.com/playlist?list=PL39F5099E11FF7B5C",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Walk through one of the best-documented temperate forest gardens. Uploaded by United Diversity; the garden is run by Martin Crawford."
+    },
+    {
+      "category": "permaculture",
+      "title": "Karl's Food Forest Garden – Permaculture Design",
+      "url": "https://www.youtube.com/playlist?list=PLa4G7Q1nAEmIARvNDIrXui4L6ECtXmbiA",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "A food forest on a small suburban lot, useful for seeing what is realistic without acreage."
+    },
+    {
+      "category": "permaculture",
+      "title": "Curtis Stone – Market Garden",
+      "url": "https://www.youtube.com/playlist?list=PL0-eENDJNcJCJA0BR7sAW72IaJHJy5kLC",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Big playlist from a working urban grower on running a profitable small-scale market garden (micro farm)."
+    },
+    {
+      "category": "permaculture",
+      "title": "r/permaculture",
+      "url": "https://www.reddit.com/r/permaculture/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Large general permaculture community for design questions and project photos.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "permaculture",
+      "title": "r/foodforests",
+      "url": "https://www.reddit.com/r/foodforests/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Community focused on food forests and edible landscapes, with real planting plans and photos.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "permaculture",
+      "title": "Permies.com forums",
+      "url": "https://permies.com/forums",
+      "type": "community",
+      "platform": "Forum",
+      "note": "Long-running permaculture forum with deep archived threads on design, soil, trees and building."
+    },
+    {
+      "category": "permaculture",
+      "title": "Permaculture Association (UK)",
+      "url": "https://www.permaculture.org.uk/",
+      "type": "community",
+      "platform": "Web",
+      "note": "Charity and practitioner network with free guides, case studies and a directory of demonstration sites."
+    },
+    {
+      "category": "permaculture",
+      "title": "Training Manual for Applied Agroforestry Practices",
+      "url": "https://centerforagroforestry.org/download-training-manual-for-applied-agroforestry-practices/",
+      "type": "guide",
+      "platform": "University of Missouri Center for Agroforestry",
+      "note": "Free university manual covering alley cropping, silvopasture, riparian buffers, forest farming and windbreaks, from a Missouri-based center.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "permaculture",
+      "title": "Farmers of Forty Centuries (F. H. King, 1911)",
+      "url": "https://www.gutenberg.org/ebooks/5350",
+      "type": "guide",
+      "platform": "Project Gutenberg",
+      "note": "Public-domain classic on closed-loop, centuries-old farming in East Asia that influenced permaculture thinking."
+    },
+    {
+      "category": "permaculture",
+      "title": "Agroforestry: An Overview (NCAT / ATTRA)",
+      "url": "https://www.ncat.org/publication/agroforestry-an-overview/",
+      "type": "guide",
+      "platform": "NCAT / ATTRA",
+      "note": "Free sustainable-agriculture publication from a long-standing national non-profit."
+    },
+    {
+      "category": "permaculture",
+      "title": "Agroforestry Research Trust (Martin Crawford)",
+      "url": "https://www.agroforestry.co.uk/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Practitioner's own site for a decades-old forest garden, with plant information and research."
+    },
+    {
+      "category": "permaculture",
+      "title": "Krameterhof (Sepp Holzer)",
+      "url": "https://krameterhof.at/en/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Official site of the Austrian mountain farm known for terraces, ponds and high-altitude food systems."
+    },
+    {
+      "category": "permaculture",
+      "title": "Permaculture Principles (David Holmgren)",
+      "url": "https://permacultureprinciples.com/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "The co-originator's own explanation of the 12 design principles."
+    },
+    {
+      "category": "permaculture",
+      "title": "Plants For A Future (PFAF) database",
+      "url": "https://pfaf.org/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Searchable database of edible, medicinal and useful plants with growing requirements."
+    },
+    {
+      "category": "building",
+      "title": "Natural Building How-To Masterclass (Michael G. Smith)",
+      "url": "https://www.youtube.com/playlist?list=PLMRx8kgwkvhJ2a8o7kqmaUDpTmdYtSuch",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Cob, straw bale and earthen building demonstrated by natural builder Michael G. Smith. Channel: Kirsten Dirksen."
+    },
+    {
+      "category": "building",
+      "title": "Straw Bale Construction How-To Workshops",
+      "url": "https://www.youtube.com/playlist?list=PL1q1ailceWCBme00DP7ZcxUhk13GaqBwp",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Workshop-style straw bale building from the Strawbale.com team (channel: Straw Bale Homes)."
+    },
+    {
+      "category": "building",
+      "title": "Natural Plasters and Finishes",
+      "url": "https://www.youtube.com/playlist?list=PLszR4Kay3CEvgWGBeexjBvnNAzQiEuOtc",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Earthen plaster, lime plaster and tadelakt demonstrations (channel: This Cob House)."
+    },
+    {
+      "category": "building",
+      "title": "Hempcrete Homes & Real Builds",
+      "url": "https://www.youtube.com/playlist?list=PLSMLbTK8hmfzNfosqlVG4OGd7K-z0TRQf",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "On-site case studies of hemp-lime construction across North America (channel: Hemp Technologies Global)."
+    },
+    {
+      "category": "building",
+      "title": "Building with Rammed Earth: Foundations of a Healthy Home",
+      "url": "https://www.youtube.com/playlist?list=PL3z9ODgbwboXugNXnLIqAP4lSbHAeVVUM",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Short series documenting a rammed earth build (channel: The Healthy Building Project)."
+    },
+    {
+      "category": "building",
+      "title": "How To Build A Cob House (Natural Buildings)",
+      "url": "https://www.youtube.com/playlist?list=PLfDPHn0r-W0AN8af630vvvvXG7AC2_rgV",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Step-by-step cob walls from clay, sand and straw."
+    },
+    {
+      "category": "building",
+      "title": "r/NaturalBuilding",
+      "url": "https://www.reddit.com/r/NaturalBuilding/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Community for cob, straw bale, earthbag, timber frame and other natural methods.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "building",
+      "title": "r/earthbagbuilding",
+      "url": "https://www.reddit.com/r/earthbagbuilding/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Earthbag and superadobe builders sharing projects and costs.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "building",
+      "title": "GreenHomeBuilding",
+      "url": "https://www.greenhomebuilding.com/",
+      "type": "community",
+      "platform": "Forum",
+      "note": "Long-running natural building and earthbag community with an article index."
+    },
+    {
+      "category": "building",
+      "title": "Rammed Earth Walls for Buildings (USDA Farmers' Bulletin 1500)",
+      "url": "https://archive.org/details/CAT87204745",
+      "type": "guide",
+      "platform": "Internet Archive",
+      "note": "1926 US Department of Agriculture bulletin on rammed earth construction, a US government publication scan."
+    },
+    {
+      "category": "building",
+      "title": "2021 IRC Appendix AS – Strawbale Construction",
+      "url": "https://codes.iccsafe.org/content/IRC2021P1/appendix-as-strawbale-construction",
+      "type": "guide",
+      "platform": "ICC (free to read)",
+      "note": "The actual code language for straw bale walls, handy when talking to inspectors.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "building",
+      "title": "Wood Handbook: Wood as an Engineering Material",
+      "url": "https://research.fs.usda.gov/fpl/wood-handbook",
+      "type": "guide",
+      "platform": "USDA Forest Service",
+      "note": "Free government reference on wood properties and timber design from the Forest Products Laboratory."
+    },
+    {
+      "category": "building",
+      "title": "Earthbag Building (Owen Geiger)",
+      "url": "https://www.earthbagbuilding.com/articles/howto.htm",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Practitioner's free how-to for earthbag homes."
+    },
+    {
+      "category": "building",
+      "title": "CalEarth",
+      "url": "https://calearth.org/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Institute founded by architect Nader Khalili, teaching and documenting superadobe (earthbag) building."
+    },
+    {
+      "category": "building",
+      "title": "Habitable (formerly Healthy Building Network)",
+      "url": "https://habitablefuture.org/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Research on the chemistry of building materials; healthybuilding.net now redirects here."
+    },
+    {
+      "category": "building",
+      "title": "Earthship Biotecture",
+      "url": "https://earthship.com/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Long-running off-grid, earth-sheltered building project with many built examples."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Install It Right: Solar Components One by One",
+      "url": "https://www.youtube.com/playlist?list=PLtwYFVmSu7AmaS0vFCmA4aU9Ug_fvB4Yh",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Component-by-component walkthrough of a residential solar install (channel: MattMan's Solar)."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Heat Pumps and Home Efficiency",
+      "url": "https://www.youtube.com/playlist?list=PLqlCC9duWNvx1UxponP9j_ftBhXgtJFpl",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Heat pumps, insulation and windows for making an existing house efficient (channel: Comfort Ready Home)."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Introduction to Home Energy Retrofits",
+      "url": "https://www.youtube.com/playlist?list=PLlbW7jHE7jWn06IMjpXvqGId9JGwvXe4z",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Community Energy Association primer on retrofitting existing homes."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Building a Net Zero Ready Home",
+      "url": "https://www.youtube.com/playlist?list=PLPnPaoj_HMG1KP1GUqdL227gb5uTSfrmJ",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Focus on Energy series on what a net-zero-ready home takes and costs."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Microgrids for community resilience",
+      "url": "https://www.youtube.com/playlist?list=PLY2KCiAmSzyj3mZ4aFACe2CbXY3hGYT5p",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Colorado Department of Local Affairs videos on community microgrids."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Our Best Rainwater Harvesting Projects",
+      "url": "https://www.youtube.com/playlist?list=PLxq0V7Ywuysau9D2dchWeoVC_DK2JBvvm",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "A desert homestead's rainwater harvesting builds (channel: Our Self-Reliant Life)."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "DIY Solar Forum",
+      "url": "https://diysolarforum.com/",
+      "type": "community",
+      "platform": "Forum",
+      "note": "Active forum for DIY solar, batteries and off-grid system design."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "r/solar",
+      "url": "https://www.reddit.com/r/solar/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Homeowner solar discussions, quote reviews and install experiences.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "OpenEnergyMonitor community",
+      "url": "https://community.openenergymonitor.org/",
+      "type": "community",
+      "platform": "Forum",
+      "note": "Open-source energy and heat pump monitoring community."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "The Texas Manual on Rainwater Harvesting (TWDB, PDF)",
+      "url": "https://www.twdb.texas.gov/publications/brochures/conservation/doc/RainwaterHarvestingManual_3rdedition.pdf",
+      "type": "guide",
+      "platform": "Texas Water Development Board",
+      "note": "State agency manual on sizing, filtering and storing household rainwater."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Greywater Action",
+      "url": "https://greywateraction.org/",
+      "type": "guide",
+      "platform": "Web",
+      "note": "Educator collaborative teaching home-scale greywater, rainwater and related water systems."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Building Science Corporation",
+      "url": "https://buildingscience.com/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Large free library on how real houses handle heat, moisture and air, useful before any retrofit."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Brad Lancaster – Harvesting Rainwater",
+      "url": "https://www.harvestingrainwater.com/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Practitioner's site with free resources from his water-harvesting home in Tucson."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Rewiring America",
+      "url": "https://www.rewiringamerica.org/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Non-profit with calculators for electrifying a home and finding incentives."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "PVWatts Calculator",
+      "url": "https://pvwatts.nlr.gov/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Free tool for estimating solar production at any address. Run by the national lab formerly known as NREL."
+    },
+    {
+      "category": "sustainable-tech",
+      "title": "Home Assistant",
+      "url": "https://www.home-assistant.io/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Open-source home automation platform for tracking and automating existing devices."
+    },
+    {
+      "category": "open-tech",
+      "title": "Open Source Ecology Introduction",
+      "url": "https://youtube.com/playlist?list=PL5DD5E8447F3CD3F0",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Videos on the project's goals and progress, from Marcin Jakubowski's channel."
+    },
+    {
+      "category": "open-tech",
+      "title": "FarmBot Stories",
+      "url": "https://www.youtube.com/playlist?list=PLMhsMRlKjcNJtAazq0LyttOrg0641i18R",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "People using FarmBot for food sovereignty, accessibility, education and research."
+    },
+    {
+      "category": "open-tech",
+      "title": "Neural Networks: Zero to Hero (Andrej Karpathy)",
+      "url": "https://youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Builds neural networks from scratch in code, step by step."
+    },
+    {
+      "category": "open-tech",
+      "title": "Hugging Face Course",
+      "url": "https://www.youtube.com/playlist?list=PLo2EIpI_JMQvWfQndUesu0nPBAtZ9gP1o",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Video companion to the free Hugging Face course on working with open models."
+    },
+    {
+      "category": "open-tech",
+      "title": "Farm Hack",
+      "url": "https://farmhack.org/",
+      "type": "community",
+      "platform": "Web",
+      "note": "Farmers sharing open-source tool designs and building them together."
+    },
+    {
+      "category": "open-tech",
+      "title": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Large community for running open-weight models on your own hardware.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "open-tech",
+      "title": "ROS 2 documentation: tutorials",
+      "url": "https://docs.ros.org/en/humble/Tutorials.html",
+      "type": "guide",
+      "platform": "Docs",
+      "note": "Official tutorials for the Robot Operating System.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "open-tech",
+      "title": "Open Source Ecology",
+      "url": "https://www.opensourceecology.org/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Farmers and engineers building open-source plans for the Global Village Construction Set of machines."
+    },
+    {
+      "category": "open-tech",
+      "title": "Open Source Ecology wiki",
+      "url": "https://wiki.opensourceecology.org/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Build documentation, plans and blueprints for OSE machines."
+    },
+    {
+      "category": "open-tech",
+      "title": "FarmBot",
+      "url": "https://farm.bot/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Open-source CNC garden robot with open hardware, software and documentation."
+    },
+    {
+      "category": "open-tech",
+      "title": "AgOpenGPS documentation",
+      "url": "https://docs.agopengps.com/",
+      "type": "tool",
+      "platform": "Docs",
+      "note": "Open-source precision-agriculture guidance and mapping you can build on commodity hardware."
+    },
+    {
+      "category": "open-tech",
+      "title": "OpenWeedLocator",
+      "url": "https://github.com/geezacoleman/OpenWeedLocator",
+      "type": "tool",
+      "platform": "GitHub",
+      "note": "Open-source, low-cost image-based weed detector described in a peer-reviewed paper."
+    },
+    {
+      "category": "open-tech",
+      "title": "Open Source Hardware Association",
+      "url": "https://oshwa.org/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Defines open source hardware and maintains a certification directory."
+    },
+    {
+      "category": "open-tech",
+      "title": "OLMo (Allen Institute for AI)",
+      "url": "https://allenai.org/olmo",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Fully open language models with open weights, data and code."
+    },
+    {
+      "category": "open-tech",
+      "title": "Pl@ntNet",
+      "url": "https://plantnet.org/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Citizen-science plant identification, a practical everyday use of open AI."
+    },
+    {
+      "category": "art",
+      "title": "Blender Fundamentals (official)",
+      "url": "https://youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Official beginner series for Blender, the free 3D creation suite."
+    },
+    {
+      "category": "art",
+      "title": "The Coding Train – Start learning here!",
+      "url": "https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Friendly beginner path into creative coding with p5.js, by Daniel Shiffman."
+    },
+    {
+      "category": "art",
+      "title": "How to Code Generative Art using p5.js",
+      "url": "https://www.youtube.com/playlist?list=PLnJOmsprq3bE0QLbe7wZ8yb1-Dt0FBcP5",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Generative art tutorials (channel: Steve's Makerspace)."
+    },
+    {
+      "category": "art",
+      "title": "How I make ceramic sculpture",
+      "url": "https://www.youtube.com/playlist?list=PLn4wMLs83P_vn0KIUCUljEunrYbLej9CC",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Hand-built ceramic sculpture process (channel: Liang Ceramic Studio)."
+    },
+    {
+      "category": "art",
+      "title": "Printmaking Tutorials (Michelle Rozic)",
+      "url": "https://youtube.com/playlist?list=PLXeFvZkZPHnxiQ83CAmEdl5tJjNZppyZZ",
+      "type": "playlist",
+      "platform": "YouTube",
+      "note": "Printmaking techniques from a working artist."
+    },
+    {
+      "category": "art",
+      "title": "r/creativecoding",
+      "url": "https://www.reddit.com/r/creativecoding/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Generative and code-based art sharing.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "art",
+      "title": "r/ordinals",
+      "url": "https://www.reddit.com/r/ordinals/",
+      "type": "community",
+      "platform": "Reddit",
+      "note": "Community for Bitcoin Ordinals and inscription art.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "art",
+      "title": "OpenProcessing",
+      "url": "https://openprocessing.org/",
+      "type": "community",
+      "platform": "Web",
+      "note": "Community for sharing and remixing creative-coding sketches.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "art",
+      "title": "Ordinals Handbook",
+      "url": "https://docs.ordinals.com/",
+      "type": "guide",
+      "platform": "Docs",
+      "note": "Official documentation for Ordinal theory and inscriptions."
+    },
+    {
+      "category": "art",
+      "title": "The Nature of Code",
+      "url": "https://natureofcode.com/",
+      "type": "guide",
+      "platform": "Web",
+      "note": "Free online book on simulating natural systems with code, by Daniel Shiffman."
+    },
+    {
+      "category": "art",
+      "title": "Blender",
+      "url": "https://www.blender.org/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Free, open-source 3D creation software.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "art",
+      "title": "three.js",
+      "url": "https://threejs.org/",
+      "type": "tool",
+      "platform": "Web",
+      "note": "Open-source WebGL library for 3D on the web."
+    },
+    {
+      "category": "art",
+      "title": "Met Museum Open Access",
+      "url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Policy and downloads for the museum's CC0 public-domain images.",
+      "linkCheck": "bot-blocked"
+    },
+    {
+      "category": "art",
+      "title": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/",
+      "type": "reference",
+      "platform": "Web",
+      "note": "Curated essays and collections of public-domain art and literature."
+    }
+  ],
+  "collectedArtists": []
+}
