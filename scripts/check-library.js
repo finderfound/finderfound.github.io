@@ -66,7 +66,7 @@ const handles = new Set();
   if (!CONF.includes(a.confidence)) problems.push(label + ': bad confidence ' + a.confidence);
   if (!Array.isArray(a.evidence) || !a.evidence.length) problems.push(label + ': missing evidence');
   if (a.xUrl) {
-    if (!/^https:\/\/x\.com\/[A-Za-z0-9_]{1,15}$/.test(a.xUrl)) problems.push(label + ': bad xUrl ' + a.xUrl);
+    if (!/^https:\/\/(x\.com\/[A-Za-z0-9_]{1,15}|www\.instagram\.com\/[A-Za-z0-9_.]+\/)$/.test(a.xUrl)) problems.push(label + ": bad xUrl " + a.xUrl);
     const h = a.xUrl.split('/').pop().toLowerCase();
     if (handles.has(h)) problems.push(label + ': DUPLICATE artist handle ' + h);
     handles.add(h);

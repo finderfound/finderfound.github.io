@@ -751,10 +751,10 @@
       "active": true
     },
     {
-      "name": "ArieteDot",
-      "handle": "ArieteDot",
-      "xUrl": "https://x.com/ArieteDot",
-      "note": "Artist behind Ordskul: Runiskul, Ape Brothers and the free-to-collect apple piece (collection account @ordskul)",
+      "name": "Arietoshi",
+      "handle": "Arietoshi",
+      "xUrl": "https://x.com/Arietoshi",
+      "note": "Artist behind Ordskul: Runiskul, Ape Brothers and the free-to-collect apple piece (collection account @ordskul) (formerly @ArieteDot)",
       "confidence": "high",
       "evidence": [
         {
@@ -771,8 +771,7 @@
         }
       ],
       "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+      "active": true
     },
     {
       "name": "Artoonty",
@@ -1316,10 +1315,10 @@
       "profileStatus": "not on X; Instagram handle as stated in the post"
     },
     {
-      "name": "solanapoet",
-      "handle": "solanapoet",
-      "xUrl": "https://x.com/solanapoet",
-      "note": "Early drip.haus NFTs, first coffee table book, signed prints",
+      "name": "degenpoet",
+      "handle": "degenpoet",
+      "xUrl": "https://x.com/degenpoet",
+      "note": "Early drip.haus NFTs, first coffee table book, signed prints (formerly @solanapoet)",
       "confidence": "high",
       "evidence": [
         {
@@ -1332,8 +1331,7 @@
         }
       ],
       "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+      "active": true
     },
     {
       "name": "Soulmate | SBE Founder",
@@ -1435,8 +1433,8 @@
     },
     {
       "name": "ThePinkyvision",
-      "handle": "ThePinkyvision",
-      "xUrl": "https://x.com/ThePinkyvision",
+      "handle": null,
+      "xUrl": "https://www.instagram.com/thepinkyvision/",
       "note": "Physical prints ordered via LunaLauncher; signed print mint",
       "confidence": "high",
       "evidence": [
@@ -1451,7 +1449,7 @@
       ],
       "lastActive": null,
       "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+      "portfolio": "https://www.instagram.com/thepinkyvision/"
     },
     {
       "name": "Todd McFarlane",
@@ -1669,10 +1667,10 @@
       "active": true
     },
     {
-      "name": "cockyjuiceABBs",
-      "handle": "cockyjuiceABBs",
-      "xUrl": "https://x.com/cockyjuiceABBs",
-      "note": "Artist behind Alien Buddy Buds: signed Catalien sketch, first ABB (Pumpkin head, Cat alien) and more ABB pieces (project account @AlienBuddyBuds)",
+      "name": "DanZRAAart",
+      "handle": "DanZRAAart",
+      "xUrl": "https://x.com/DanZRAAart",
+      "note": "Artist behind Alien Buddy Buds: signed Catalien sketch, first ABB (Pumpkin head, Cat alien) and more ABB pieces (project account @AlienBuddyBuds) (formerly @cockyjuiceABBs)",
       "confidence": "high",
       "evidence": [
         {
@@ -1685,8 +1683,7 @@
         }
       ],
       "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)",
+      "active": true,
       "portfolio": "https://linktr.ee/cheekyjuice"
     },
     {
