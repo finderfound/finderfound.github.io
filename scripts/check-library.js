@@ -45,6 +45,17 @@ lib.entries.forEach((e, i) => {
   } catch (err) {
     problems.push(label + ': invalid URL ' + e.url);
   }
+  (e.links || []).forEach((l) => {
+    if (!l.label || !l.url) { problems.push(label + ': link missing label or url'); return; }
+    try {
+      if (!/^https:\/\//.test(l.url)) problems.push(label + ': link must be https ' + l.url);
+      const n = normalizeUrl(l.url);
+      if (seen.has(n)) problems.push(label + ': link DUPLICATE of ' + seen.get(n) + ' (' + n + ')');
+      else seen.set(n, label + ' link ' + l.label);
+    } catch (err) {
+      problems.push(label + ': invalid link URL ' + l.url);
+    }
+  });
 });
 
 const CONF = ['high', 'medium', 'low'];

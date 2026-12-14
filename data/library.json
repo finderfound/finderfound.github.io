@@ -30,6 +30,33 @@
   "entries": [
     {
       "category": "permaculture",
+      "title": "Antioch Urban Growers (Kansas City, MO)",
+      "url": "https://www.antiochurbangrowers.com/",
+      "type": "reference",
+      "platform": "Website",
+      "note": "Featured local: community urban farm and greenhouse north of the river in Kansas City, focused on healthy soil, with fresh local produce, events and free gardening education. 2727 NE 44th St.",
+      "featured": true,
+      "links": [
+        {
+          "label": "Google listing",
+          "url": "https://www.google.com/maps/place/Antioch+Urban+Growers/@39.1736056,-94.5500099,17z/data=!4m13!1m7!3m6!1s0x87c0f9c3c2452193:0xcff71674a50bec0a!2s2727+NE+44th+St,+Kansas+City,+MO+64117!3b1!8m2!3d39.1735968!4d-94.5478165!3m4!1s0x87c0f9c3def32867:0xf72ad06e93249453!8m2!3d39.1736056!4d-94.5478212"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/antiochurbangrowers"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/antiochurbangrowers/"
+        },
+        {
+          "label": "Store",
+          "url": "https://antiochurbang.square.site"
+        }
+      ]
+    },
+    {
+      "category": "permaculture",
       "title": "Geoff Lawton – Online Permaculture Design Course Preview",
       "url": "https://www.youtube.com/playlist?list=PL321kfqP1fZkopt0KZmnPMVHawu7qZzb9",
       "type": "playlist",

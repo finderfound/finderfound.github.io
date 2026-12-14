@@ -45,7 +45,7 @@
     if (state.cat !== 'all' && e.category !== state.cat) return false;
     if (state.type !== 'all' && e.type !== state.type) return false;
     if (state.q) {
-      var hay = (e.title + ' ' + e.note + ' ' + e.platform + ' ' + TYPE_LABEL[e.type] + ' ' + hostOf(e.url)).toLowerCase();
+      var hay = (e.title + ' ' + e.note + ' ' + e.platform + ' ' + (e.links || []).map(function (l) { return l.label + ' ' + hostOf(l.url); }).join(' ') + ' ' + TYPE_LABEL[e.type] + ' ' + hostOf(e.url)).toLowerCase();
       var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
       for (var i = 0; i < words.length; i++) if (hay.indexOf(words[i]) === -1) return false;
     }
@@ -64,6 +64,23 @@
     a.appendChild(el('div', 'ff-lib-title', e.title));
     a.appendChild(el('div', 'ff-lib-note', e.note));
     a.appendChild(el('div', 'ff-lib-host', hostOf(e.url) + ' \u2197'));
+    if (e.featured) a.classList.add('ff-lib-featured');
+    if (e.links && e.links.length) {
+      // Card holds several links, so the outer element becomes a div and the main link moves inside.
+      var wrap = el('div', 'ff-lib-card ff-lib-multi' + (e.featured ? ' ff-lib-featured' : ''));
+      var main = el('a', 'ff-lib-main');
+      main.href = e.url; main.target = '_blank'; main.rel = 'noopener noreferrer';
+      while (a.firstChild) main.appendChild(a.firstChild);
+      wrap.appendChild(main);
+      var chips = el('div', 'ff-lib-links');
+      e.links.forEach(function (l) {
+        var c = el('a', 'ff-lib-linkchip', l.label);
+        c.href = l.url; c.target = '_blank'; c.rel = 'noopener noreferrer';
+        chips.appendChild(c);
+      });
+      wrap.appendChild(chips);
+      return wrap;
+    }
     return a;
   }
 
@@ -136,7 +153,7 @@
       sec.appendChild(el('h2', null, c.title));
       sec.appendChild(el('p', 'ff-lib-blurb', c.blurb));
       var grid = el('div', 'ff-lib-grid');
-      items.forEach(function (e) { grid.appendChild(card(e)); });
+      items.slice().sort(function (x, y) { return (y.featured ? 1 : 0) - (x.featured ? 1 : 0); }).forEach(function (e) { grid.appendChild(card(e)); });
       sec.appendChild(grid);
       if (showArtists) sec.appendChild(artistsBlock());
       elContent.appendChild(sec);
