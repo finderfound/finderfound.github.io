@@ -1786,22 +1786,6 @@
       "active": true
     },
     {
-      "name": "Lama Inu Collectiva",
-      "handle": "LamaInuC",
-      "xUrl": "https://x.com/LamaInuC",
-      "note": "Doodle Llama #368 (minted)",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1773816142697574441",
-          "date": "2024-03-29"
-        }
-      ],
-      "portfolio": "https://lamainucollectiva.xyz/",
-      "lastActive": "2025-01-08",
-      "active": false
-    },
-    {
       "name": "mallow",
       "handle": "mallowdotart",
       "xUrl": "https://x.com/mallowdotart",
