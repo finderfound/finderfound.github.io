@@ -590,3 +590,11 @@ a.ff-artist-card:focus-visible {
 .ff-body {
   /* base body class if needed */
 }
+/* Small phones: keep logo + 5 nav links on one line */
+@media (max-width: 480px) {
+  .site-header { gap: 10px; padding: 12px 4vw; }
+  .logo { gap: 6px; letter-spacing: 0.04em; }
+  .logo-mark { font-size: 1.3rem; }
+  .logo-text { font-size: 0.78rem; letter-spacing: 0.04em; }
+  .nav { gap: 11px; font-size: 0.8rem; }
+}

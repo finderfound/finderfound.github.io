@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>finderfound // play — Yarn Ball Maze</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Yarn Ball Maze: tilt the board and roll the yarn ball into the basket before it unravels. A free browser mini-game starring Luna and Midnight." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="games/yarn-maze/yarn-maze.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+  </script>
+</head>
+<body class="ff-body ym-body">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">✦</span>
+      <span class="logo-text">finderfound</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">home</a>
+      <a href="art.html">art</a>
+      <a href="shop.html">shop</a>
+      <a href="library.html">library</a>
+      <a href="play.html">play</a>
+    </nav>
+  </header>
+
+  <main class="ym-wrap">
+    <div id="ymStage" class="ym-stage" aria-label="Yarn Ball Maze game board">
+      <div class="ym-hud">
+        <div class="ym-meter" title="Your yarn is the timer">
+          <span class="ym-meter-label">yarn</span>
+          <div class="ym-meter-bar"><div id="ymYarnFill"></div></div>
+          <span id="ymYarnPct">100%</span>
+        </div>
+        <div class="ym-buttons">
+          <button id="ymTilt" class="ym-btn" type="button" hidden>📱 Tilt</button>
+          <button id="ymSound" class="ym-btn" type="button" aria-pressed="false">🔇 Sound Off</button>
+          <button id="ymRestart" class="ym-btn" type="button">↻ Restart</button>
+        </div>
+      </div>
+      <div id="ymFx" class="ym-fx"></div>
+      <div id="ymStick" class="ym-stick"><div class="ym-knob"></div></div>
+      <div id="ymOverlay" class="ym-overlay">
+        <div class="ym-card"><h2>Yarn Ball <span class="ff-accent">Maze</span></h2><p class="ym-sub">Loading…</p>
+          <noscript><p>This game needs JavaScript.</p></noscript></div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="games/yarn-maze/game.js"></script>
+  <script>
+    // If the 3D library can't load (offline / blocked CDN), say so instead of hanging on "Loading…".
+    setTimeout(function () {
+      if (window.__ymReady) return;
+      var o = document.getElementById("ymOverlay");
+      if (o && !o.hidden && /Loading/.test(o.textContent)) o.innerHTML = '<div class="ym-card"><h2>Still loading…</h2><p class="ym-sub">The 3D engine is taking a while. Check your connection and refresh.</p></div>';
+    }, 12000);
+  </script>
+</body>
+</html>
