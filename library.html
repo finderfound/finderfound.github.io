@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <title>finderfound // library</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="A link-only library of free and open-source resources: permaculture, natural building, sustainable home tech, open-source machines and AI, and art." />
+  <meta name="description" content="A link-only library of free and open-source resources: permaculture, natural building, sustainable home tech, open-source machines and AI, and tools and tutorials for making art and games." />
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,6 +30,7 @@
 
     .ff-lib-section { margin-bottom: 44px; }
     .ff-lib-section h2 { font-size: 1.35rem; margin: 0 0 4px; }
+    .ff-lib-subhead { font-size: 1.02rem; margin: 26px 0 12px; color: var(--accent); font-weight: 600; letter-spacing: 0.01em; }
     .ff-lib-blurb { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; max-width: 720px; line-height: 1.5; }
     .ff-lib-grid > * { min-width: 0; }
     .ff-lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
@@ -47,16 +48,6 @@
     .ff-lib-note { color: var(--muted); font-size: 0.86rem; line-height: 1.45; }
     .ff-lib-host { margin-top: auto; padding-top: 4px; font-size: 0.75rem; color: rgba(139,144,176,0.8); word-break: break-all; }
 
-    .ff-lib-artists { margin-top: 18px; padding: 18px 20px; border-radius: var(--radius-lg); border: 1px dashed rgba(192,132,252,0.55); background: rgba(192,132,252,0.05); }
-    .ff-lib-artists h3 { margin: 0 0 6px; font-size: 1.05rem; color: #c084fc; }
-    .ff-lib-artists p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
-    .ff-lib-artists-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
-
-    .ff-lib-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-    .ff-tag { font-size: 0.68rem; letter-spacing: 0.03em; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border-soft); color: var(--muted); }
-    .ff-tag-confirm { color: #fbbf24; border-color: rgba(251,191,36,0.5); background: rgba(251,191,36,0.08); }
-    .ff-tag-quiet { color: #94a3b8; border-color: rgba(148,163,184,0.4); }
-    .ff-lib-artist { word-break: break-word; }
     .ff-lib-main { display: flex; flex-direction: column; gap: 8px; color: inherit; text-decoration: none; flex: 1; }
     .ff-lib-main:focus-visible { outline: 2px solid var(--accent, #4ff2c2); outline-offset: 3px; border-radius: 6px; }
     .ff-lib-featured { border-color: rgba(77,242,194,0.45); }
@@ -102,7 +93,7 @@
     </p>
 
     <div class="ff-lib-controls">
-      <input id="libSearch" class="ff-lib-search" type="search" placeholder="Search the library (e.g. cob, solar, robot, ceramics)" aria-label="Search the library" autocomplete="off" />
+      <input id="libSearch" class="ff-lib-search" type="search" placeholder="Search the library (e.g. cob, solar, robot, Godot, ceramics)" aria-label="Search the library" autocomplete="off" />
       <div id="libTabs" class="ff-lib-tabs" role="group" aria-label="Subjects"></div>
       <div id="libTypes" class="ff-lib-row" role="group" aria-label="Resource types"></div>
     </div>

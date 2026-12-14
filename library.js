@@ -84,43 +84,6 @@
     return a;
   }
 
-  function artistsBlock() {
-    var box = el('div', 'ff-lib-artists');
-    var list = lib.collectedArtists || [];
-    box.appendChild(el('h3', null, 'Collected artists'));
-    if (!list.length) {
-      box.appendChild(el('p', null, 'Coming soon: a showcase of artists from my collection, each linking out to their own pages. (Placeholder: no artists added yet.)'));
-      return box;
-    }
-    box.appendChild(el('p', null, list.length + ' artists whose work I have collected. Each links to their own page.'));
-    var g = el('div', 'ff-lib-artists-grid');
-    list.forEach(function (x) {
-      var isLink = !!x.xUrl;
-      var a = el(isLink ? 'a' : 'div', 'ff-lib-card ff-lib-artist');
-      if (isLink) { a.href = x.xUrl; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-      var meta = el('div', 'ff-lib-meta');
-      meta.appendChild(el('span', 'ff-lib-type ff-type-reference', 'Artist'));
-      meta.appendChild(el('span', 'ff-lib-platform', x.handle ? '@' + x.handle : 'not on X'));
-      a.appendChild(meta);
-      a.appendChild(el('div', 'ff-lib-title', x.name));
-      a.appendChild(el('div', 'ff-lib-note', x.note || ''));
-      var tags = el('div', 'ff-lib-tags');
-      if (x.confidence && x.confidence !== 'high') tags.appendChild(el('span', 'ff-tag ff-tag-confirm', 'to confirm'));
-      if (x.active === false) tags.appendChild(el('span', 'ff-tag ff-tag-quiet', 'quiet 90+ days'));
-      if (x.profileStatus && x.handle) tags.appendChild(el('span', 'ff-tag ff-tag-quiet', 'profile not found'));
-      if (tags.childNodes.length) a.appendChild(tags);
-      if (x.portfolio) {
-        var p = el('span', 'ff-lib-host', hostOf(x.portfolio) + ' \u2197');
-        a.appendChild(p);
-      } else if (isLink) {
-        a.appendChild(el('div', 'ff-lib-host', 'x.com/' + x.handle + ' \u2197'));
-      }
-      g.appendChild(a);
-    });
-    box.appendChild(g);
-    return box;
-  }
-
   function render() {
     // tabs
     elTabs.textContent = '';
@@ -145,17 +108,34 @@
     var total = 0;
     lib.categories.forEach(function (c) {
       var items = lib.entries.filter(function (e) { return e.category === c.id && matches(e); });
-      var showArtists = c.id === 'art' && (state.cat === 'all' || state.cat === 'art') && state.type === 'all' && !state.q;
-      if (!items.length && !showArtists) return;
+      if (!items.length) return;
       total += items.length;
       var sec = el('section', 'ff-lib-section');
       sec.id = c.id;
       sec.appendChild(el('h2', null, c.title));
       sec.appendChild(el('p', 'ff-lib-blurb', c.blurb));
-      var grid = el('div', 'ff-lib-grid');
-      items.slice().sort(function (x, y) { return (y.featured ? 1 : 0) - (x.featured ? 1 : 0); }).forEach(function (e) { grid.appendChild(card(e)); });
-      sec.appendChild(grid);
-      if (showArtists) sec.appendChild(artistsBlock());
+      var sorted = items.slice().sort(function (x, y) { return (y.featured ? 1 : 0) - (x.featured ? 1 : 0); });
+      if (c.subgroups && c.subgroups.length) {
+        // Optional subheadings inside a subject (used by Art), in the order listed in data/library.json.
+        c.subgroups.forEach(function (sg) {
+          var part = sorted.filter(function (e) { return e.subgroup === sg.id; });
+          if (!part.length) return;
+          sec.appendChild(el('h3', 'ff-lib-subhead', sg.title));
+          var g = el('div', 'ff-lib-grid');
+          part.forEach(function (e) { g.appendChild(card(e)); });
+          sec.appendChild(g);
+        });
+        var rest = sorted.filter(function (e) { return !c.subgroups.some(function (sg) { return sg.id === e.subgroup; }); });
+        if (rest.length) {
+          var gr = el('div', 'ff-lib-grid');
+          rest.forEach(function (e) { gr.appendChild(card(e)); });
+          sec.appendChild(gr);
+        }
+      } else {
+        var grid = el('div', 'ff-lib-grid');
+        sorted.forEach(function (e) { grid.appendChild(card(e)); });
+        sec.appendChild(grid);
+      }
       elContent.appendChild(sec);
     });
     if (!total) elContent.appendChild(el('p', 'ff-lib-empty', 'No matches. Try a different word or clear the filters.'));

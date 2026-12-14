@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const file = path.join(__dirname, '..', 'data', 'library.json');
+const artistsFile = path.join(__dirname, '..', 'data', 'artists.json');
 const TYPES = ['playlist', 'community', 'guide', 'reference', 'tool'];
 
 function normalizeUrl(raw) {
@@ -26,6 +27,8 @@ function normalizeUrl(raw) {
 }
 
 const lib = JSON.parse(fs.readFileSync(file, 'utf8'));
+const artistData = JSON.parse(fs.readFileSync(artistsFile, 'utf8'));
+if (lib.collectedArtists) { console.error('library.json must not contain collectedArtists; they live in data/artists.json'); process.exit(1); }
 const catIds = new Set(lib.categories.map((c) => c.id));
 const seen = new Map();
 const problems = [];
@@ -36,6 +39,8 @@ lib.entries.forEach((e, i) => {
     if (!e[k] || typeof e[k] !== 'string') problems.push(label + ': missing ' + k);
   }
   if (e.category && !catIds.has(e.category)) problems.push(label + ': unknown category ' + e.category);
+  const cat = lib.categories.find((c) => c.id === e.category);
+  if (cat && cat.subgroups && !cat.subgroups.some((s) => s.id === e.subgroup)) problems.push(label + ': missing or unknown subgroup ' + e.subgroup);
   if (e.type && !TYPES.includes(e.type)) problems.push(label + ': unknown type ' + e.type);
   try {
     if (!/^https:\/\//.test(e.url)) problems.push(label + ': URL must be https');
@@ -60,7 +65,7 @@ lib.entries.forEach((e, i) => {
 
 const CONF = ['high', 'medium', 'low'];
 const handles = new Set();
-(lib.collectedArtists || []).forEach((a, i) => {
+(artistData.collectedArtists || []).forEach((a, i) => {
   const label = 'artist #' + (i + 1) + ' "' + (a.name || '?') + '"';
   if (!a.name || !a.note) problems.push(label + ': missing name or note');
   if (!CONF.includes(a.confidence)) problems.push(label + ': bad confidence ' + a.confidence);
@@ -79,4 +84,4 @@ if (problems.length) {
   console.error('library.json problems:\n - ' + problems.join('\n - '));
   process.exit(1);
 }
-console.log('library.json OK: ' + lib.entries.length + ' entries, ' + seen.size + ' unique URLs, ' + (lib.collectedArtists || []).length + ' collected artists');
+console.log('library.json OK: ' + lib.entries.length + ' entries, ' + seen.size + ' unique URLs, ' + (artistData.collectedArtists || []).length + ' collected artists (data/artists.json)');

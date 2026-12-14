@@ -84,6 +84,13 @@
     <p class="ff-art-note">More collections and uploaded artwork coming soon (with modals for full views).</p>
   </section>
 
+  <!-- COLLECTED ARTISTS (rendered by artists.js from data/artists.json) -->
+  <section class="ff-artists" id="collected-artists" aria-labelledby="artistsHeading">
+    <h2 id="artistsHeading">Collected <span class="ff-accent">artists</span></h2>
+    <p class="ff-artists-intro" id="artistsIntro">Artists whose work I have collected. Each card links to their own page, so go give them a follow.</p>
+    <div id="artistsGrid" class="ff-artists-grid"><noscript><p class="ff-artists-empty">The artist list needs JavaScript to load.</p></noscript></div>
+  </section>
+
   <!-- Interactive cats + controls (on high-z layer) -->
   <div id="interactive-layer" class="ff-interactive-layer">
     <div id="soundToggle" class="ff-sound-toggle">🔊 Sound On</div>
@@ -95,6 +102,7 @@
     <img id="yarnBall" class="ff-yarn" src="assets/sprites/yarnball.png" alt="Yarn ball — click to toggle chase mode">
   </div>
 
+  <script src="artists.js"></script>
   <script src="cats.js"></script>
 </body>
 </html>
