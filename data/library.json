@@ -793,7 +793,7 @@
       "name": "ArieteDot",
       "handle": "ArieteDot",
       "xUrl": "https://x.com/ArieteDot",
-      "note": "Runiskul / Ape Brothers (Ordskul)",
+      "note": "Artist behind Ordskul: Runiskul, Ape Brothers and the free-to-collect apple piece (collection account @ordskul)",
       "confidence": "high",
       "evidence": [
         {
@@ -803,6 +803,10 @@
         {
           "url": "https://x.com/Finderfound/status/2069857074066997417",
           "date": "2026-06-24"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2096379688914419788",
+          "date": "2026-09-05"
         }
       ],
       "lastActive": null,
@@ -1947,26 +1951,6 @@
       "active": true
     },
     {
-      "name": "ordskul",
-      "handle": "ordskul",
-      "xUrl": "https://x.com/ordskul",
-      "note": "Ordskul (free-to-collect apple piece)",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2096379688914419788",
-          "date": "2026-09-05"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/2090604837557682421",
-          "date": "2026-08-21"
-        }
-      ],
-      "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
-    },
-    {
       "name": "TheMisfits",
       "handle": "TheMisfits___",
       "xUrl": "https://x.com/TheMisfits___",
@@ -2026,8 +2010,8 @@
       "name": "Jilly Snipes",
       "handle": "JillyRappaport",
       "xUrl": "https://x.com/JillyRappaport",
-      "note": "\"Honored to hold her in my collection\" (Fame Lady, tagged)",
-      "confidence": "low",
+      "note": "Artist working with Fame Lady Society (separate from the original collection's artist)",
+      "confidence": "high",
       "evidence": [
         {
           "url": "https://x.com/Finderfound/status/2088041674786095345",
