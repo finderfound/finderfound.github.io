@@ -1000,22 +1000,6 @@
       "active": true
     },
     {
-      "name": "D3fenders | Web 3 Security Co",
-      "handle": "D3fenders",
-      "xUrl": "https://x.com/D3fenders",
-      "note": "Axos on Avalanche (minted)",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1992016598119677959",
-          "date": "2025-11-21"
-        }
-      ],
-      "portfolio": "https://discord.gg/43taAwMVuS",
-      "lastActive": "2026-12-05",
-      "active": true
-    },
-    {
       "name": "Daisy CSG",
       "handle": "Daisyartss",
       "xUrl": "https://x.com/Daisyartss",
@@ -1087,25 +1071,6 @@
       ],
       "lastActive": "2025-10-25",
       "active": false
-    },
-    {
-      "name": "DUTCH",
-      "handle": "ArtistDutchArt_",
-      "xUrl": "https://x.com/ArtistDutchArt_",
-      "note": "Hand-painted hearts (Heart collection) originals received",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2062655976025792760",
-          "date": "2026-06-04"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/2000047885271072864",
-          "date": "2025-12-14"
-        }
-      ],
-      "lastActive": "2026-12-13",
-      "active": true
     },
     {
       "name": "Eka Lestienne",
@@ -1298,22 +1263,6 @@
       "active": true
     },
     {
-      "name": "MadMisty (Instagram handle not given)",
-      "handle": null,
-      "xUrl": null,
-      "note": "Print from artist seen yearly at the Renaissance Festival",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2095876510699634831",
-          "date": "2026-09-04"
-        }
-      ],
-      "lastActive": null,
-      "active": null,
-      "profileStatus": "not on X; Instagram handle as stated in the post"
-    },
-    {
       "name": "María ☾ ~ mamoresxiv",
       "handle": "mamoresxiv",
       "xUrl": "https://x.com/mamoresxiv",
@@ -1374,22 +1323,6 @@
       "profileStatus": "not on X; Instagram handle as stated in the post"
     },
     {
-      "name": "NakedNutzDAO",
-      "handle": "NakedNutzDAO",
-      "xUrl": "https://x.com/NakedNutzDAO",
-      "note": "Dark Witch collectible (Rarible)",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1738338822277005817",
-          "date": "2023-12-22"
-        }
-      ],
-      "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
-    },
-    {
       "name": "NEET",
       "handle": "NEETLabz",
       "xUrl": "https://x.com/NEETLabz",
@@ -1403,22 +1336,6 @@
       ],
       "lastActive": "2026-11-14",
       "active": true
-    },
-    {
-      "name": "OGeeZclubNFT",
-      "handle": "OGeeZclubNFT",
-      "xUrl": "https://x.com/OGeeZclubNFT",
-      "note": "OGeeZ (minted)",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1784381514953691226",
-          "date": "2024-04-28"
-        }
-      ],
-      "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
     },
     {
       "name": "OrdUniverse",
@@ -1541,22 +1458,6 @@
       "profileStatus": "not on X; Instagram handle as stated in the post"
     },
     {
-      "name": "Snoozies",
-      "handle": "snooziesNFT",
-      "xUrl": "https://x.com/snooziesNFT",
-      "note": "One Snoozie (minted on Abstract)",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2049454516291228070",
-          "date": "2026-04-29"
-        }
-      ],
-      "portfolio": "https://snoozies.xyz",
-      "lastActive": "2026-11-23",
-      "active": true
-    },
-    {
       "name": "solanapoet",
       "handle": "solanapoet",
       "xUrl": "https://x.com/solanapoet",
@@ -1593,22 +1494,6 @@
         }
       ],
       "portfolio": "https://linktr.ee/soulmate88989",
-      "lastActive": "2026-12-13",
-      "active": true
-    },
-    {
-      "name": "SYNTHTOPIA",
-      "handle": "synthtopiaworld",
-      "xUrl": "https://x.com/synthtopiaworld",
-      "note": "Synthtopia NFT bought",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2094864444480430330",
-          "date": "2026-09-01"
-        }
-      ],
-      "portfolio": "https://www.synthtopia.world",
       "lastActive": "2026-12-13",
       "active": true
     },
@@ -1912,21 +1797,6 @@
       "active": true
     },
     {
-      "name": "Barto.base.eth",
-      "handle": "bartofrenchking",
-      "xUrl": "https://x.com/bartofrenchking",
-      "note": "\"Different from the rest in my collection\"",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1786490304326975980",
-          "date": "2024-05-03"
-        }
-      ],
-      "lastActive": "2026-09-09",
-      "active": false
-    },
-    {
       "name": "cockyjuiceABBs",
       "handle": "cockyjuiceABBs",
       "xUrl": "https://x.com/cockyjuiceABBs",
@@ -1975,22 +1845,6 @@
       "active": false
     },
     {
-      "name": "DateDiver17_",
-      "handle": "DateDiver17_",
-      "xUrl": "https://x.com/DateDiver17_",
-      "note": "\"Minted one after seeing this post\"",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2064834073046974664",
-          "date": "2026-06-10"
-        }
-      ],
-      "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
-    },
-    {
       "name": "Dethlord Productions",
       "handle": "DJ_Dethlord",
       "xUrl": "https://x.com/DJ_Dethlord",
@@ -2029,22 +1883,6 @@
       "portfolio": "https://linktr.ee/emilmto",
       "lastActive": "2026-12-13",
       "active": true
-    },
-    {
-      "name": "House_of_skull",
-      "handle": "House_of_skull",
-      "xUrl": "https://x.com/House_of_skull",
-      "note": "House of Skulls #118, #5181, #3546, #2929 purchased",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1811098317486706913",
-          "date": "2024-07-10"
-        }
-      ],
-      "lastActive": null,
-      "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
     },
     {
       "name": "Jorge",
@@ -2129,22 +1967,6 @@
       "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
     },
     {
-      "name": "ShadowMan || Minting Now",
-      "handle": "ShadowMan_NFT",
-      "xUrl": "https://x.com/ShadowMan_NFT",
-      "note": "ShadowMan mint (found on Komet)",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1747045687609463087",
-          "date": "2024-01-15"
-        }
-      ],
-      "portfolio": "https://linktr.ee/ShadowManClub",
-      "lastActive": "2024-06-02",
-      "active": false
-    },
-    {
       "name": "TheMisfits",
       "handle": "TheMisfits___",
       "xUrl": "https://x.com/TheMisfits___",
@@ -2177,21 +1999,6 @@
         }
       ],
       "portfolio": "https://linktr.ee/acidstronaut",
-      "lastActive": "2026-12-13",
-      "active": true
-    },
-    {
-      "name": "Dan Kent",
-      "handle": "DanKentBuilds",
-      "xUrl": "https://x.com/DanKentBuilds",
-      "note": "Tagged in MetaVixens print reply",
-      "confidence": "low",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2113697642677211207",
-          "date": "2026-10-23"
-        }
-      ],
       "lastActive": "2026-12-13",
       "active": true
     },
@@ -2231,22 +2038,6 @@
       "active": true
     },
     {
-      "name": "Pixelated Apes",
-      "handle": "pixelated_apes",
-      "xUrl": "https://x.com/pixelated_apes",
-      "note": "\"My APES\"",
-      "confidence": "low",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1763983229915140106",
-          "date": "2024-03-02"
-        }
-      ],
-      "portfolio": "https://linktr.ee/PixelatedApes",
-      "lastActive": "2024-04-15",
-      "active": false
-    },
-    {
       "name": "Space Monkey",
       "handle": "Katman069",
       "xUrl": "https://x.com/Katman069",
@@ -2276,21 +2067,6 @@
       "portfolio": "https://super-butts.nfts2.me/",
       "lastActive": "2026-07-10",
       "active": false
-    },
-    {
-      "name": "Tbdoubleu",
-      "handle": "Tbdoubleu",
-      "xUrl": "https://x.com/Tbdoubleu",
-      "note": "\"One of my first physicals correlated with an Ordinal\" (tagged with Katman069/ArtistDutchArt_)",
-      "confidence": "low",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2099511990225912228",
-          "date": "2026-09-14"
-        }
-      ],
-      "lastActive": "2026-12-13",
-      "active": true
     }
   ]
 }
