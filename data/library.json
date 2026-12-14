@@ -873,22 +873,6 @@
       "active": true
     },
     {
-      "name": "Cassandra Club (mint is live)",
-      "handle": "cassandra_club",
-      "xUrl": "https://x.com/cassandra_club",
-      "note": "Public-phase mint to support",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1779977094211985656",
-          "date": "2024-04-15"
-        }
-      ],
-      "portfolio": "https://discord.com/invite/SyCHdBznPu",
-      "lastActive": "2024-06-01",
-      "active": false
-    },
-    {
       "name": "Chesst",
       "handle": "glitchesst",
       "xUrl": "https://x.com/glitchesst",
@@ -1228,30 +1212,6 @@
         }
       ],
       "portfolio": "https://linktr.ee/YumeriArt",
-      "lastActive": "2026-12-13",
-      "active": true
-    },
-    {
-      "name": "MetaVixens",
-      "handle": "MetaVixensNFT",
-      "xUrl": "https://x.com/MetaVixensNFT",
-      "note": "MetaVixens: first OG Vixen, rumble Vixens (secondary), exclusives, physical prints",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2128622625614438479",
-          "date": "2026-12-03"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/2113697642677211207",
-          "date": "2026-10-23"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/1913409407737569310",
-          "date": "2025-04-19"
-        }
-      ],
-      "portfolio": "https://linktr.ee/metavixens",
       "lastActive": "2026-12-13",
       "active": true
     },
@@ -1652,28 +1612,20 @@
       "active": true
     },
     {
-      "name": "3Dadz",
-      "handle": "3Dadz_",
-      "xUrl": "https://x.com/3Dadz_",
-      "note": "Added to collection",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1790437948959113458",
-          "date": "2024-05-14"
-        }
-      ],
-      "portfolio": "https://www.letsgetsoberapp.ca/",
-      "lastActive": "2026-10-25",
-      "active": true
-    },
-    {
       "name": "Ana",
       "handle": "theinkedminkNFT",
       "xUrl": "https://x.com/theinkedminkNFT",
-      "note": "First piece displayed (reply on a post tagging theinkedminkNFT and MetaVixens)",
-      "confidence": "medium",
+      "note": "Artist behind MetaVixens: first OG Vixen, rumble Vixens (secondary), exclusives, physical prints (project account @MetaVixensNFT)",
+      "confidence": "high",
       "evidence": [
+        {
+          "url": "https://x.com/Finderfound/status/2128622625614438479",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2113697642677211207",
+          "date": "2026-10-23"
+        },
         {
           "url": "https://x.com/Finderfound/status/2056823552196977061",
           "date": "2026-05-19"
@@ -1681,11 +1633,17 @@
         {
           "url": "https://x.com/Finderfound/status/2055828870486483353",
           "date": "2026-05-17"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1913409407737569310",
+          "date": "2025-04-19"
         }
       ],
       "portfolio": "https://metavixens.io/",
       "lastActive": "2026-12-13",
-      "active": true
+      "active": true,
+      "projectUrl": "https://x.com/MetaVixensNFT",
+      "projectLinktree": "https://linktr.ee/metavixens"
     },
     {
       "name": "ANON",
