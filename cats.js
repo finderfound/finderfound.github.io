@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let chaseMode = false;
   let randomChase = false;
   let mousePos = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
-  let soundEnabled = true;
+  let soundEnabled = false;
   let nightMode = false;
 
   /* ---------- ELEMENTS ---------- */
