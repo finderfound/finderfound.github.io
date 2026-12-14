@@ -699,25 +699,6 @@
       "active": true
     },
     {
-      "name": "xy_anon",
-      "handle": "xy_anon",
-      "xUrl": "https://x.com/xy_anon",
-      "note": "Animated art pieces (first one picked up; gifted one)",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2093834121415913551",
-          "date": "2026-08-29"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/2058988803868512651",
-          "date": "2026-05-25"
-        }
-      ],
-      "lastActive": "2026-12-13",
-      "active": true
-    },
-    {
       "name": "Crypt Social Club",
       "handle": "cryptsocialclub",
       "xUrl": "https://x.com/cryptsocialclub",
@@ -767,26 +748,6 @@
       ],
       "portfolio": "https://www.akidcalledbeast.com",
       "lastActive": "2026-12-09",
-      "active": true
-    },
-    {
-      "name": "Alien Buddy Buds",
-      "handle": "AlienBuddyBuds",
-      "xUrl": "https://x.com/AlienBuddyBuds",
-      "note": "Signed sketch (Catalien) + ABB pieces",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2083611837338456162",
-          "date": "2026-08-01"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/2014758876701458609",
-          "date": "2026-01-23"
-        }
-      ],
-      "portfolio": "https://linktr.ee/cheekyjuice",
-      "lastActive": "2026-12-13",
       "active": true
     },
     {
@@ -931,7 +892,7 @@
       "name": "Chesst",
       "handle": "glitchesst",
       "xUrl": "https://x.com/glitchesst",
-      "note": "Inscription collected on OrdDropz; custom piece",
+      "note": "Artist behind OrdUniverse: Iconic Anomalies (Kin) Rootdream Child; custom 1/1 Anomaly; also Inscription collected on OrdDropz; custom piece (project account @OrdUniverse)",
       "confidence": "high",
       "evidence": [
         {
@@ -941,6 +902,14 @@
         {
           "url": "https://x.com/Finderfound/status/2093865940421144798",
           "date": "2026-08-30"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2102033925291843622",
+          "date": "2026-09-21"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2073151332781814154",
+          "date": "2026-07-03"
         }
       ],
       "portfolio": "https://orduniverse.com/",
@@ -1247,26 +1216,6 @@
       "active": true
     },
     {
-      "name": "Lunatics",
-      "handle": "LunaticsBTC",
-      "xUrl": "https://x.com/LunaticsBTC",
-      "note": "Lunatics collection (bought on secondary), 100+ mints on LunaLauncher",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1997381528406700377",
-          "date": "2025-12-06"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/1993326594354827419",
-          "date": "2025-11-25"
-        }
-      ],
-      "portfolio": "https://ord.net/collection/lunatics",
-      "lastActive": "2026-12-11",
-      "active": true
-    },
-    {
       "name": "María ☾ ~ mamoresxiv",
       "handle": "mamoresxiv",
       "xUrl": "https://x.com/mamoresxiv",
@@ -1327,41 +1276,6 @@
       "profileStatus": "not on X; Instagram handle as stated in the post"
     },
     {
-      "name": "NEET",
-      "handle": "NEETLabz",
-      "xUrl": "https://x.com/NEETLabz",
-      "note": "Original NEET Labz collection",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/1811964635051930111",
-          "date": "2024-07-13"
-        }
-      ],
-      "lastActive": "2026-11-14",
-      "active": true
-    },
-    {
-      "name": "OrdUniverse",
-      "handle": "OrdUniverse",
-      "xUrl": "https://x.com/OrdUniverse",
-      "note": "Iconic Anomalies (Kin) Rootdream Child; custom 1/1 Anomaly",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2102033925291843622",
-          "date": "2026-09-21"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/2073151332781814154",
-          "date": "2026-07-03"
-        }
-      ],
-      "portfolio": "https://ord.net/creator/OrdUniverse",
-      "lastActive": "2026-12-12",
-      "active": true
-    },
-    {
       "name": "Pablo OTR",
       "handle": "Pablo_OTR",
       "xUrl": "https://x.com/Pablo_OTR",
@@ -1407,26 +1321,6 @@
       ],
       "portfolio": "https://linktr.ee/lilypoe_art",
       "lastActive": "2026-12-13",
-      "active": true
-    },
-    {
-      "name": "Planets",
-      "handle": "PlanetsBitcoin",
-      "xUrl": "https://x.com/PlanetsBitcoin",
-      "note": "Planets (minted first set; later a 4-pack via trade)",
-      "confidence": "high",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2105693845694333125",
-          "date": "2026-10-01"
-        },
-        {
-          "url": "https://x.com/Finderfound/status/1915176620748423321",
-          "date": "2025-04-23"
-        }
-      ],
-      "portfolio": "https://ordinal.io/command",
-      "lastActive": "2026-12-11",
       "active": true
     },
     {
@@ -1559,12 +1453,20 @@
       "name": "theartist",
       "handle": "TheArtistBTC",
       "xUrl": "https://x.com/TheArtistBTC",
-      "note": "Physical prints ordered via LunaLauncher",
+      "note": "Artist behind Lunatics: Lunatics collection (bought on secondary), 100+ mints on LunaLauncher; also Physical prints ordered via LunaLauncher (project account @LunaticsBTC)",
       "confidence": "high",
       "evidence": [
         {
           "url": "https://x.com/Finderfound/status/1989204090291904691",
           "date": "2025-11-14"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1997381528406700377",
+          "date": "2025-12-06"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1993326594354827419",
+          "date": "2025-11-25"
         }
       ],
       "portfolio": "https://spamthechain.com/launchpad/drop/dump-my-bags",
@@ -1789,12 +1691,20 @@
       "name": "ANON",
       "handle": "Animated_Nature",
       "xUrl": "https://x.com/Animated_Nature",
-      "note": "Animated pieces collected",
-      "confidence": "medium",
+      "note": "Artist behind xy_anon: Animated art pieces (first one picked up; gifted one); also Animated pieces collected (project account @xy_anon)",
+      "confidence": "high",
       "evidence": [
         {
           "url": "https://x.com/Finderfound/status/2030690545342005706",
           "date": "2026-03-08"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2093834121415913551",
+          "date": "2026-08-29"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2058988803868512651",
+          "date": "2026-05-25"
         }
       ],
       "lastActive": "2026-12-13",
@@ -1804,28 +1714,41 @@
       "name": "cockyjuiceABBs",
       "handle": "cockyjuiceABBs",
       "xUrl": "https://x.com/cockyjuiceABBs",
-      "note": "\"My first ABB\" (Pumpkin head, Cat alien)",
-      "confidence": "medium",
+      "note": "Artist behind Alien Buddy Buds: Signed sketch (Catalien) + ABB pieces; also \"My first ABB\" (Pumpkin head, Cat alien) (project account @AlienBuddyBuds)",
+      "confidence": "high",
       "evidence": [
         {
           "url": "https://x.com/Finderfound/status/2083611837338456162",
           "date": "2026-08-01"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2014758876701458609",
+          "date": "2026-01-23"
         }
       ],
       "lastActive": null,
       "active": null,
-      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)"
+      "profileStatus": "not found via X API (renamed, deleted, suspended or restricted)",
+      "portfolio": "https://linktr.ee/cheekyjuice"
     },
     {
       "name": "Creator",
       "handle": "CreatorBitcoin",
       "xUrl": "https://x.com/CreatorBitcoin",
-      "note": "Planets creator; minted one per Planet held",
-      "confidence": "medium",
+      "note": "Artist behind Planets: Planets (minted first set; later a 4-pack via trade); also Planets creator; minted one per Planet held (project account @PlanetsBitcoin)",
+      "confidence": "high",
       "evidence": [
         {
           "url": "https://x.com/Finderfound/status/2078517051115942245",
           "date": "2026-07-18"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/2105693845694333125",
+          "date": "2026-10-01"
+        },
+        {
+          "url": "https://x.com/Finderfound/status/1915176620748423321",
+          "date": "2025-04-23"
         }
       ],
       "portfolio": "https://ordinal.io",
@@ -1939,8 +1862,8 @@
       "name": "OGDad",
       "handle": "OGDAD__",
       "xUrl": "https://x.com/OGDAD__",
-      "note": "\"Holding every one I've minted or bought on secondary\"",
-      "confidence": "medium",
+      "note": "Artist behind TheMisfits: Same reply as OGDAD__ (tagged both); also \"Holding every one I've minted or bought on secondary\" (project account @TheMisfits___)",
+      "confidence": "high",
       "evidence": [
         {
           "url": "https://x.com/Finderfound/status/2116401617285063094",
@@ -1948,23 +1871,8 @@
         }
       ],
       "lastActive": "2026-12-13",
-      "active": true
-    },
-    {
-      "name": "TheMisfits",
-      "handle": "TheMisfits___",
-      "xUrl": "https://x.com/TheMisfits___",
-      "note": "Same reply as OGDAD__ (tagged both)",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "url": "https://x.com/Finderfound/status/2116401617285063094",
-          "date": "2026-10-31"
-        }
-      ],
-      "portfolio": "https://linktr.ee/themisfits___",
-      "lastActive": "2026-12-13",
-      "active": true
+      "active": true,
+      "portfolio": "https://linktr.ee/themisfits___"
     },
     {
       "name": "ACID",
